@@ -1,0 +1,83 @@
+[
+  {
+    "name": "vrnom",
+    "room_id": "6af58fca51291a20e4b6c00d",
+    "api_token": "a489994736a3011f5ab4e5470a92d73b744aaa2be587b5ba47206bcb7786ee17",
+    "port": 5011,
+    "owner_username": "ElPhantom",
+    "icecast_url": "icecast://source:BkurjyQTU035@node6.quaxly.com:26140/bigaka.mp3",
+    "owners": [
+      "willi_adoville",
+      "ephabie_",
+      "ornella.cesmoi",
+      "big_aka47",
+      "b1g_g",
+      "big_aka",
+      "01h128"
+    ],
+    "admins": [],
+    "moderators": [
+      "K_G7",
+      "Orleans_Brown",
+      "Ornella.cesmoi",
+      "S_txne",
+      "la_diva_229",
+      "La.dame_secrete",
+      "Ephabie_",
+      "BIG_AKA47",
+      "evra2251",
+      "El_xavie_22",
+      "Zaba_2",
+      "criminel2guerre",
+      "LVTTHUN3",
+      "analiss2",
+      "Cam_237",
+      "0_Matheo_0"
+    ],
+    "vips": [
+      "Jasmina_27",
+      "la_diva_229",
+      "BB_NICAPOL",
+      "Wvntche2",
+      "La.dame_secrete",
+      "__himra__",
+      "Zaba_2",
+      "Kess_LK2",
+      "teilla_lazou",
+      "01h128",
+      "ApproachabilityCampaigning"
+    ],
+    "bot_position": {
+      "x": 16.009998321533,
+      "y": 0.5,
+      "z": 28.499799728394,
+      "facing": "FrontLeft"
+    }
+  },
+  {
+    "name": "good",
+    "room_id": "69f0bbb2c42da99c26ef3586",
+    "api_token": "a55e3a75056f7b16befcd0f05c86d4183b334fb5996bfaf3b2cbe5e5dc548a64",
+    "port": 5012,
+    "owner_username": "ElPhantom",
+    "icecast_url": "icecast://source:s2OznXuqVhEo@node6.quaxly.com:26140/goodbrif.mp3",
+    "owners": [
+      "ElPhantom",
+      "brfreezy",
+      "goodgrief"
+    ],
+    "admins": [],
+    "moderators": [
+      "VexxedV"
+    ],
+    "vips": [
+      "VexxedV"
+    ],
+    "bot_position": {
+      "x": 1.492928981781,
+      "y": 0.0,
+      "z": 0.50707107782364,
+      "facing": "FrontRight"
+    }
+  }
+]

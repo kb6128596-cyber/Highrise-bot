@@ -1,0 +1,5 @@
+highrise-bot-sdk
+flask
+yt-dlp
+ffmpeg-python
+pydub

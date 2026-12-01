@@ -1,0 +1,3612 @@
+{
+    "casual": [
+        {
+            "id": "body-flesh",
+            "palette": 65
+        },
+        {
+            "id": "shirt-n_flashysuit",
+            "palette": 0
+        },
+        {
+            "id": "pants-n_foldedpreppantsdarkblue",
+            "palette": 0
+        },
+        {
+            "id": "eye-n_animecollection2018bishoneneyes",
+            "palette": 7
+        },
+        {
+            "id": "eyebrow-n_12",
+            "palette": 1
+        },
+        {
+            "id": "nose-n_12",
+            "palette": 0
+        },
+        {
+            "id": "hair_front-n_malenew09",
+            "palette": 1
+        },
+        {
+            "id": "hair_back-n_malenew09",
+            "palette": 1
+        },
+        {
+            "id": "sock-n_starteritems2020whitesocks",
+            "palette": 0
+        },
+        {
+            "id": "shoes-n_whitelaceupdans",
+            "palette": 0
+        },
+        {
+            "id": "mouth-basic2018unimpressed",
+            "palette": -1
+        }
+    ],
+    "noob": [
+        {
+            "id": "hair_front-n_malenew05",
+            "palette": 1
+        },
+        {
+            "id": "hair_back-n_malenew05",
+            "palette": 1
+        },
+        {
+            "id": "body-flesh",
+            "palette": 27
+        },
+        {
+            "id": "eye-n_basic2018malesquaresleepy",
+            "palette": 7
+        },
+        {
+            "id": "eyebrow-n_basic2018newbrows07",
+            "palette": 0
+        },
+        {
+            "id": "nose-n_basic2018newnose05",
+            "palette": 0
+        },
+        {
+            "id": "mouth-basic2018chippermouth",
+            "palette": -1
+        },
+        {
+            "id": "freckle-n_basic2018freckle04",
+            "palette": 0
+        },
+        {
+            "id": "shirt-n_room32019denimjackethoodie",
+            "palette": 0
+        },
+        {
+            "id": "pants-n_starteritems2019cuffedjeanswhite",
+            "palette": 0
+        },
+        {
+            "id": "shoes-n_room32019socksneakersgrey",
+            "palette": 0
+        }
+    ],
+    "1": [
+        {
+            "id": "body-flesh",
+            "palette": 65
+        },
+        {
+            "id": "shirt-n_weddingbubblegrab2022blackblazershirtopen",
+            "palette": -1
+        },
+        {
+            "id": "pants-n_weddingbubblegrab2022blackcigarettepants",
+            "palette": -1
+        },
+        {
+            "id": "nose-n_01",
+            "palette": -1
+        },
+        {
+            "id": "glasses-n_registrationavatars2023billieglasses",
+            "palette": -1
+        },
+        {
+            "id": "shoes-n_platformsneakerblack",
+            "palette": -1
+        },
+        {
+            "id": "mouth-n_aprilfoolsinvisible2020mouth",
+            "palette": 0
+        },
+        {
+            "id": "hair_front-n_malenew01",
+            "palette": 1
+        },
+        {
+            "id": "hair_back-n_malenew01",
+            "palette": 1
+        },
+        {
+            "id": "eye-n_basic2018zanyeyes",
+            "palette": 7
+        },
+        {
+            "id": "eyebrow-n_21",
+            "palette": -1
+        }
+    ],
+    "2": [
+        {
+            "id": "body-flesh",
+            "palette": 0
+        },
+        {
+            "id": "nose-n_01",
+            "palette": 0
+        },
+        {
+            "id": "freckle-n_basic2018freckle22",
+            "palette": 0
+        },
+        {
+            "id": "eyebrow-n_basic2018newbrows16",
+            "palette": 1
+        },
+        {
+            "id": "mouth-basic2018chippermouth",
+            "palette": -1
+        },
+        {
+            "id": "hair_front-n_malenew14",
+            "palette": 1
+        },
+        {
+            "id": "hair_back-n_malenew14",
+            "palette": 1
+        },
+        {
+            "id": "eye-m_12b",
+            "palette": 31
+        },
+        {
+            "id": "shirt-n_room12019buttondownblack",
+            "palette": 0
+        },
+        {
+            "id": "pants-n_room12019formalslacksblack",
+            "palette": 0
+        },
+        {
+            "id": "bag-n_dailyquestv22024spikeyjacket",
+            "palette": 0
+        },
+        {
+            "id": "hat-n_room22019headphonesblack_1",
+            "palette": 0
+        },
+        {
+            "id": "glasses-n_registrationavatars2023billieglasses",
+            "palette": 0
+        },
+        {
+            "id": "hat-n_septskypass2021piercedcap_1",
+            "palette": 0
+        },
+        {
+            "id": "hat-n_dailyquestv22024spikeygoggles",
+            "palette": 0
+        },
+        {
+            "id": "shoes-n_registrationavatars2023gothguyboots",
+            "palette": 0
+        }
+    ],
+    "3": [
+        {
+            "id": "body-flesh",
+            "palette": 65
+        },
+        {
+            "id": "eye-n_animecollection2018bishoneneyes",
+            "palette": 7
+        },
+        {
+            "id": "eyebrow-n_12",
+            "palette": 1
+        },
+        {
+            "id": "nose-n_12",
+            "palette": 0
+        },
+        {
+            "id": "hair_front-n_malenew09",
+            "palette": 1
+        },
+        {
+            "id": "hair_back-n_malenew09",
+            "palette": 1
+        },
+        {
+            "id": "shirt-n_leodailies19leotop",
+            "palette": 0
+        },
+        {
+            "id": "pants-n_leodailies19leobottoms",
+            "palette": 0
+        },
+        {
+            "id": "glasses-n_leodailies19orangeshades",
+            "palette": 0
+        },
+        {
+            "id": "handbag-n_leodailies19leobuddy",
+            "palette": 0
+        },
+        {
+            "id": "hat-n_leodailies19lionears",
+            "palette": 0
+        },
+        {
+            "id": "shoes-n_leodailies19yellowconverse",
+            "palette": 0
+        },
+        {
+            "id": "mouth-basic2018unimpressed",
+            "palette": -1
+        }
+    ],
+    "4": [
+        {
+            "id": "body-flesh",
+            "palette": 65
+        },
+        {
+            "id": "shirt-n_flashysuit",
+            "palette": 0
+        },
+        {
+            "id": "pants-n_foldedpreppantsdarkblue",
+            "palette": 0
+        },
+        {
+            "id": "eye-n_animecollection2018bishoneneyes",
+            "palette": 7
+        },
+        {
+            "id": "eyebrow-n_12",
+            "palette": 1
+        },
+        {
+            "id": "nose-n_12",
+            "palette": 0
+        },
+        {
+            "id": "hair_front-n_malenew09",
+            "palette": 1
+        },
+        {
+            "id": "hair_back-n_malenew09",
+            "palette": 1
+        },
+        {
+            "id": "sock-n_starteritems2020whitesocks",
+            "palette": 0
+        },
+        {
+            "id": "shoes-n_whitelaceupdans",
+            "palette": 0
+        },
+        {
+            "id": "mouth-basic2018unimpressed",
+            "palette": -1
+        }
+    ],
+    "5": [
+        {
+            "id": "body-flesh",
+            "palette": 0
+        },
+        {
+            "id": "freckle-n_registrationavatars2023contour",
+            "palette": 0
+        },
+        {
+            "id": "nose-n_07_b",
+            "palette": 0
+        },
+        {
+            "id": "eyebrow-n_basic2018newbrows07",
+            "palette": 0
+        },
+        {
+            "id": "eye-n_basic2018malesquare",
+            "palette": 7
+        },
+        {
+            "id": "mouth-basic2018grin",
+            "palette": -1
+        },
+        {
+            "id": "pants-n_room12019formalslacksblack",
+            "palette": 0
+        },
+        {
+            "id": "hair_front-n_malenew04",
+            "palette": 1
+        },
+        {
+            "id": "hair_back-n_malenew04",
+            "palette": 1
+        },
+        {
+            "id": "shirt-n_room32019malepuffyjacketgreen",
+            "palette": 0
+        }
+    ],
+    "6": [
+        {
+            "id": "body-flesh",
+            "palette": 0
+        },
+        {
+            "id": "freckle-n_registrationavatars2023contour",
+            "palette": 0
+        },
+        {
+            "id": "freckle-n_basic2018freckle22",
+            "palette": 0
+        },
+        {
+            "id": "sock-n_starteritems2020whitesocks",
+            "palette": 0
+        },
+        {
+            "id": "shoes-n_starteritems2018conversewhite",
+            "palette": 0
+        },
+        {
+            "id": "hair_front-n_basic2019faceframewaves",
+            "palette": 1
+        },
+        {
+            "id": "hair_back-n_basic2019wavylongbob",
+            "palette": 1
+        },
+        {
+            "id": "mouth-basic2018thinpeaked",
+            "palette": 0
+        },
+        {
+            "id": "nose-n_basic2018newnose20",
+            "palette": 0
+        },
+        {
+            "id": "eyebrow-n_07",
+            "palette": 1
+        },
+        {
+            "id": "eye-n_basic2018starryeye",
+            "palette": 7
+        },
+        {
+            "id": "shirt-n_room32019croppedspaghettitankblack",
+            "palette": 0
+        },
+        {
+            "id": "pants-n_room32019highwasittrackshortsblack",
+            "palette": 0
+        }
+    ],
+    "7": [
+        {
+            "id": "body-flesh",
+            "palette": 65
+        },
+        {
+            "id": "dress-f_tankdress_green",
+            "palette": 0
+        },
+        {
+            "id": "pants-n_underwearstore2021bikinibottom",
+            "palette": 0
+        },
+        {
+            "id": "shoes-n_starteritems2019flatswhite",
+            "palette": 0
+        },
+        {
+            "id": "hair_front-n_basic2020overshoulderpony",
+            "palette": 1
+        },
+        {
+            "id": "hair_back-n_basic2020overshoulderpony",
+            "palette": 1
+        },
+        {
+            "id": "eye-n_basic2018heavymascera",
+            "palette": 7
+        },
+        {
+            "id": "eyebrow-n_basic2018newbrows16",
+            "palette": 1
+        },
+        {
+            "id": "nose-n_01",
+            "palette": 0
+        },
+        {
+            "id": "mouth-basic2018thinround",
+            "palette": 3
+        }
+    ],
+    "8": [
+        {
+            "id": "body-flesh",
+            "palette": 65
+        },
+        {
+            "id": "eye-n_basic2018heavymascera",
+            "palette": 7
+        },
+        {
+            "id": "eyebrow-n_basic2018newbrows16",
+            "palette": 1
+        },
+        {
+            "id": "nose-n_01",
+            "palette": 0
+        },
+        {
+            "id": "dress-n_goldilocksgrab2021vintagemini",
+            "palette": 0
+        },
+        {
+            "id": "shoes-n_goldilocksgrab2021princessheels",
+            "palette": 0
+        },
+        {
+            "id": "hair_front-f_20",
+            "palette": 80
+        },
+        {
+            "id": "hair_back-n_dailyquest2024highponywavy",
+            "palette": 80
+        },
+        {
+            "id": "freckle-n_basic2018freckle22",
+            "palette": 0
+        },
+        {
+            "id": "mouth-basic2018chubbymouth",
+            "palette": 3
+        }
+    ],
+    "10": [
+        {
+            "id": "hair_front-n_malenew13",
+            "palette": 1
+        },
+        {
+            "id": "body-flesh",
+            "palette": 1
+        },
+        {
+            "id": "eye-n_basic2018malealmond",
+            "palette": 7
+        },
+        {
+            "id": "eyebrow-n_26",
+            "palette": 0
+        },
+        {
+            "id": "nose-n_01",
+            "palette": 0
+        },
+        {
+            "id": "mouth-basic2018thinround",
+            "palette": -1
+        },
+        {
+            "id": "shirt-n_room12019sweaterwithbuttondowngrey",
+            "palette": -1
+        },
+        {
+            "id": "pants-n_room32019baggytrackpantsgreycamo",
+            "palette": -1
+        },
+        {
+            "id": "shoes-n_room22019tallsocks",
+            "palette": -1
+        },
+        {
+            "id": "glasses-n_room12019circleframes",
+            "palette": -1
+        },
+        {
+            "id": "shoes-n_whitedans",
+            "palette": -1
+        },
+        {
+            "id": "freckle-n_basic2018freckle22",
+            "palette": -1
+        },
+        {
+            "id": "hair_back-n_malenew13",
+            "palette": -1
+        }
+    ],
+    "9": [
+        {
+            "id": "body-flesh",
+            "palette": 65
+        },
+        {
+            "id": "shirt-n_astronautgrab2019spacesuit",
+            "palette": -1
+        },
+        {
+            "id": "pants-n_astronautgrab2019spacepants",
+            "palette": -1
+        },
+        {
+            "id": "nose-n_01",
+            "palette": -1
+        },
+        {
+            "id": "hat-n_astronautgrab2019cap_3",
+            "palette": -1
+        },
+        {
+            "id": "shoes-n_astronautgrab2019spaceshoes",
+            "palette": -1
+        },
+        {
+            "id": "mouth-n_aprilfoolsinvisible2020mouth",
+            "palette": 0
+        },
+        {
+            "id": "hair_front-n_malenew01",
+            "palette": 1
+        },
+        {
+            "id": "hair_back-n_malenew01",
+            "palette": 1
+        },
+        {
+            "id": "eye-n_basic2018zanyeyes",
+            "palette": 7
+        },
+        {
+            "id": "eyebrow-n_21",
+            "palette": -1
+        },
+        {
+            "id": "bag-n_astronautgrab2019wings",
+            "palette": -1
+        },
+        {
+            "id": "gloves-n_astronautgrab2019gloves",
+            "palette": -1
+        },
+        {
+            "id": "hat-n_astronautgrab2019nasahelmet_3",
+            "palette": -1
+        },
+        {
+            "id": "bag-n_astronautgrab2019jetpack",
+            "palette": -1
+        },
+        {
+            "id": "bag-n_astronautgrab2019spacecat",
+            "palette": -1
+        }
+    ],
+    "11": [
+        {
+            "id": "body-flesh",
+            "palette": 65
+        },
+        {
+            "id": "shirt-n_peridotdailies2020peridotjacket",
+            "palette": -1
+        },
+        {
+            "id": "pants-n_peridotdailies2020peridotrippedjeans",
+            "palette": -1
+        },
+        {
+            "id": "nose-n_01",
+            "palette": -1
+        },
+        {
+            "id": "glasses-n_peridotdailies2020peridotglasses",
+            "palette": -1
+        },
+        {
+            "id": "shoes-n_peridotdailies2020peridotsneakers",
+            "palette": -1
+        },
+        {
+            "id": "mouth-n_aprilfoolsinvisible2020mouth",
+            "palette": 0
+        },
+        {
+            "id": "hair_front-n_malenew01",
+            "palette": 1
+        },
+        {
+            "id": "hair_back-n_malenew01",
+            "palette": 1
+        },
+        {
+            "id": "eye-n_basic2018zanyeyes",
+            "palette": 7
+        },
+        {
+            "id": "eyebrow-n_21",
+            "palette": -1
+        },
+        {
+            "id": "bag-n_peridotdailies2020peridotbreezeaura",
+            "palette": -1
+        },
+        {
+            "id": "hat-n_peridotdailies2020peridothat_1",
+            "palette": -1
+        }
+    ],
+    "12": [
+        {
+            "id": "body-flesh",
+            "palette": 65
+        },
+        {
+            "id": "shirt-n_highrisetroopersvillains2017lustortop",
+            "palette": -1
+        },
+        {
+            "id": "pants-n_highrisetroopervillains2017lustorpants",
+            "palette": -1
+        },
+        {
+            "id": "nose-n_01",
+            "palette": -1
+        },
+        {
+            "id": "shoes-n_highrisetrooperviallians2017lustorboots",
+            "palette": -1
+        },
+        {
+            "id": "mouth-n_aprilfoolsinvisible2020mouth",
+            "palette": 0
+        },
+        {
+            "id": "hair_front-n_malenew01",
+            "palette": 1
+        },
+        {
+            "id": "hair_back-n_malenew01",
+            "palette": 1
+        },
+        {
+            "id": "eye-n_basic2018zanyeyes",
+            "palette": 7
+        },
+        {
+            "id": "eyebrow-n_21",
+            "palette": -1
+        },
+        {
+            "id": "gloves-n_highrisetroopervillains2017lustorgloves",
+            "palette": -1
+        },
+        {
+            "id": "handbag-n_highrisetroopervillains2017lustorsword",
+            "palette": -1
+        },
+        {
+            "id": "hat-n_highrisetroopervillains2017lustorhelmet_3",
+            "palette": -1
+        }
+    ],
+    "13": [
+        {
+            "id": "body-flesh",
+            "palette": 65
+        },
+        {
+            "id": "shirt-n_2016ninjashirt",
+            "palette": -1
+        },
+        {
+            "id": "pants-n_2016ninjapants",
+            "palette": -1
+        },
+        {
+            "id": "nose-n_01",
+            "palette": -1
+        },
+        {
+            "id": "glasses-n_registrationavatars2023billieglasses",
+            "palette": -1
+        },
+        {
+            "id": "shoes-n_2016ninjashoes",
+            "palette": -1
+        },
+        {
+            "id": "mouth-n_aprilfoolsinvisible2020mouth",
+            "palette": 0
+        },
+        {
+            "id": "hair_front-n_2016ninjahair",
+            "palette": 1
+        },
+        {
+            "id": "hair_back-n_2016ninjahair",
+            "palette": 1
+        },
+        {
+            "id": "eye-n_basic2018zanyeyes",
+            "palette": 7
+        },
+        {
+            "id": "eyebrow-n_21",
+            "palette": -1
+        }
+    ],
+    "14": [
+        {
+            "id": "body-flesh",
+            "palette": 65
+        },
+        {
+            "id": "shirt-n_electionsuitwhite",
+            "palette": -1
+        },
+        {
+            "id": "pants-n_electionpantswhite",
+            "palette": -1
+        },
+        {
+            "id": "nose-n_01",
+            "palette": -1
+        },
+        {
+            "id": "glasses-n_registrationavatars2023billieglasses",
+            "palette": -1
+        },
+        {
+            "id": "shoes-n_whitedans",
+            "palette": -1
+        },
+        {
+            "id": "mouth-n_aprilfoolsinvisible2020mouth",
+            "palette": 0
+        },
+        {
+            "id": "hair_front-n_malenew01",
+            "palette": 1
+        },
+        {
+            "id": "hair_back-n_malenew01",
+            "palette": 1
+        },
+        {
+            "id": "eye-n_basic2018zanyeyes",
+            "palette": 7
+        },
+        {
+            "id": "eyebrow-n_21",
+            "palette": -1
+        }
+    ],
+    "15": [
+        {
+            "id": "body-flesh",
+            "palette": 65
+        },
+        {
+            "id": "shirt-m_suit_black",
+            "palette": -1
+        },
+        {
+            "id": "pants-n_room12019formalslacksblack",
+            "palette": -1
+        },
+        {
+            "id": "nose-n_01",
+            "palette": -1
+        },
+        {
+            "id": "glasses-n_registrationavatars2023billieglasses",
+            "palette": -1
+        },
+        {
+            "id": "shoes-n_platformsneakerblack",
+            "palette": -1
+        },
+        {
+            "id": "mouth-n_aprilfoolsinvisible2020mouth",
+            "palette": 0
+        },
+        {
+            "id": "hair_front-n_malenew01",
+            "palette": 1
+        },
+        {
+            "id": "hair_back-n_malenew01",
+            "palette": 1
+        },
+        {
+            "id": "eye-n_basic2018zanyeyes",
+            "palette": 7
+        },
+        {
+            "id": "eyebrow-n_21",
+            "palette": -1
+        }
+    ],
+    "16": [
+        {
+            "id": "body-flesh",
+            "palette": 65
+        },
+        {
+            "id": "shirt-n_weddingbubblegrab2022blackblazershirtopen",
+            "palette": -1
+        },
+        {
+            "id": "pants-n_weddingbubblegrab2022blackcigarettepants",
+            "palette": -1
+        },
+        {
+            "id": "nose-n_01",
+            "palette": -1
+        },
+        {
+            "id": "glasses-n_registrationavatars2023billieglasses",
+            "palette": -1
+        },
+        {
+            "id": "shoes-n_platformsneakerblack",
+            "palette": -1
+        },
+        {
+            "id": "mouth-n_aprilfoolsinvisible2020mouth",
+            "palette": 0
+        },
+        {
+            "id": "hair_front-n_malenew01",
+            "palette": 1
+        },
+        {
+            "id": "hair_back-n_malenew01",
+            "palette": 1
+        },
+        {
+            "id": "eye-n_basic2018zanyeyes",
+            "palette": 7
+        },
+        {
+            "id": "eyebrow-n_21",
+            "palette": -1
+        }
+    ],
+    "17": [
+        {
+            "id": "body-flesh",
+            "palette": 65
+        },
+        {
+            "id": "shirt-n_weddingbubblegrab2022pinkblazershirtopen",
+            "palette": -1
+        },
+        {
+            "id": "pants-n_weddingbubblegrab2022pinkslimpants",
+            "palette": -1
+        },
+        {
+            "id": "nose-n_01",
+            "palette": -1
+        },
+        {
+            "id": "glasses-n_registrationavatars2023billieglasses",
+            "palette": -1
+        },
+        {
+            "id": "shoes-n_whitedans",
+            "palette": -1
+        },
+        {
+            "id": "mouth-n_aprilfoolsinvisible2020mouth",
+            "palette": 0
+        },
+        {
+            "id": "hair_front-n_malenew01",
+            "palette": 1
+        },
+        {
+            "id": "hair_back-n_malenew01",
+            "palette": 1
+        },
+        {
+            "id": "eye-n_basic2018zanyeyes",
+            "palette": 7
+        },
+        {
+            "id": "eyebrow-n_21",
+            "palette": -1
+        }
+    ],
+    "18": [
+        {
+            "id": "body-flesh",
+            "palette": 65
+        },
+        {
+            "id": "shirt-n_womensmonth2024hoodiewhite",
+            "palette": -1
+        },
+        {
+            "id": "pants-n_starteritems2019mensshortswhite",
+            "palette": -1
+        },
+        {
+            "id": "nose-n_01",
+            "palette": -1
+        },
+        {
+            "id": "glasses-n_registrationavatars2023billieglasses",
+            "palette": -1
+        },
+        {
+            "id": "shoes-n_whitedans",
+            "palette": -1
+        },
+        {
+            "id": "mouth-n_aprilfoolsinvisible2020mouth",
+            "palette": 0
+        },
+        {
+            "id": "hair_front-n_malenew01",
+            "palette": 1
+        },
+        {
+            "id": "hair_back-n_malenew01",
+            "palette": 1
+        },
+        {
+            "id": "eye-n_basic2018zanyeyes",
+            "palette": 7
+        },
+        {
+            "id": "eyebrow-n_21",
+            "palette": -1
+        }
+    ],
+    "19": [
+        {
+            "id": "body-flesh",
+            "palette": 65
+        },
+        {
+            "id": "shirt-n_mayflowersudcskypass2023larkzeibluedaisyjacket",
+            "palette": -1
+        },
+        {
+            "id": "pants-n_items2021blackjoggers",
+            "palette": -1
+        },
+        {
+            "id": "nose-n_01",
+            "palette": -1
+        },
+        {
+            "id": "glasses-n_registrationavatars2023billieglasses",
+            "palette": -1
+        },
+        {
+            "id": "shoes-n_platformsneakerblack",
+            "palette": -1
+        },
+        {
+            "id": "mouth-n_aprilfoolsinvisible2020mouth",
+            "palette": 0
+        },
+        {
+            "id": "hair_front-n_malenew01",
+            "palette": 1
+        },
+        {
+            "id": "hair_back-n_malenew01",
+            "palette": 1
+        },
+        {
+            "id": "eye-n_basic2018zanyeyes",
+            "palette": 7
+        },
+        {
+            "id": "eyebrow-n_21",
+            "palette": -1
+        }
+    ],
+    "20": [
+        {
+            "id": "body-flesh",
+            "palette": 65
+        },
+        {
+            "id": "shirt-n_weirdstuffsale2022hellshirt",
+            "palette": -1
+        },
+        {
+            "id": "pants-n_items2021blackjoggers",
+            "palette": -1
+        },
+        {
+            "id": "nose-n_01",
+            "palette": -1
+        },
+        {
+            "id": "glasses-n_registrationavatars2023billieglasses",
+            "palette": -1
+        },
+        {
+            "id": "shoes-n_platformsneakerblack",
+            "palette": -1
+        },
+        {
+            "id": "mouth-n_aprilfoolsinvisible2020mouth",
+            "palette": 0
+        },
+        {
+            "id": "hair_front-n_malenew01",
+            "palette": 1
+        },
+        {
+            "id": "hair_back-n_malenew01",
+            "palette": 1
+        },
+        {
+            "id": "eye-n_basic2018zanyeyes",
+            "palette": 7
+        },
+        {
+            "id": "eyebrow-n_21",
+            "palette": -1
+        }
+    ],
+    "21": [
+        {
+            "id": "body-flesh",
+            "palette": 65
+        },
+        {
+            "id": "shirt-n_mayflowersudcskypass2023larkzeibluedaisyjacket",
+            "palette": -1
+        },
+        {
+            "id": "pants-n_items2021blackjoggers",
+            "palette": -1
+        },
+        {
+            "id": "nose-n_01",
+            "palette": -1
+        },
+        {
+            "id": "glasses-n_registrationavatars2023billieglasses",
+            "palette": -1
+        },
+        {
+            "id": "shoes-n_platformsneakerblack",
+            "palette": -1
+        },
+        {
+            "id": "mouth-n_aprilfoolsinvisible2020mouth",
+            "palette": 0
+        },
+        {
+            "id": "hair_front-n_malenew01",
+            "palette": 1
+        },
+        {
+            "id": "hair_back-n_malenew01",
+            "palette": 1
+        },
+        {
+            "id": "eye-n_basic2018zanyeyes",
+            "palette": 7
+        },
+        {
+            "id": "eyebrow-n_21",
+            "palette": -1
+        }
+    ],
+    "22": [
+        {
+            "id": "body-flesh",
+            "palette": 65
+        },
+        {
+            "id": "shirt-n_2016newyearcoat",
+            "palette": -1
+        },
+        {
+            "id": "pants-n_2016newyearpants",
+            "palette": -1
+        },
+        {
+            "id": "nose-n_01",
+            "palette": -1
+        },
+        {
+            "id": "glasses-n_registrationavatars2023billieglasses",
+            "palette": -1
+        },
+        {
+            "id": "shoes-n_2016newyearboots",
+            "palette": -1
+        },
+        {
+            "id": "mouth-n_aprilfoolsinvisible2020mouth",
+            "palette": 0
+        },
+        {
+            "id": "hair_front-n_malenew01",
+            "palette": 1
+        },
+        {
+            "id": "hair_back-n_malenew01",
+            "palette": 1
+        },
+        {
+            "id": "eye-n_basic2018zanyeyes",
+            "palette": 7
+        },
+        {
+            "id": "eyebrow-n_21",
+            "palette": -1
+        }
+    ],
+    "23": [
+        {
+            "id": "body-flesh",
+            "palette": 65
+        },
+        {
+            "id": "shirt-n_electionsuitdark",
+            "palette": -1
+        },
+        {
+            "id": "pants-n_electionpantswhite",
+            "palette": -1
+        },
+        {
+            "id": "nose-n_01",
+            "palette": -1
+        },
+        {
+            "id": "glasses-n_registrationavatars2023billieglasses",
+            "palette": -1
+        },
+        {
+            "id": "shoes-n_whitedans",
+            "palette": -1
+        },
+        {
+            "id": "mouth-n_aprilfoolsinvisible2020mouth",
+            "palette": 0
+        },
+        {
+            "id": "hair_front-n_malenew01",
+            "palette": 1
+        },
+        {
+            "id": "hair_back-n_malenew01",
+            "palette": 1
+        },
+        {
+            "id": "eye-n_basic2018zanyeyes",
+            "palette": 7
+        },
+        {
+            "id": "eyebrow-n_21",
+            "palette": -1
+        }
+    ],
+    "24": [
+        {
+            "id": "body-flesh",
+            "palette": 65
+        },
+        {
+            "id": "shirt-n_bastilleday2018suit",
+            "palette": -1
+        },
+        {
+            "id": "pants-n_bastilleday2018strippants",
+            "palette": -1
+        },
+        {
+            "id": "nose-n_01",
+            "palette": -1
+        },
+        {
+            "id": "glasses-n_registrationavatars2023billieglasses",
+            "palette": -1
+        },
+        {
+            "id": "shoes-n_whitedans",
+            "palette": -1
+        },
+        {
+            "id": "mouth-n_aprilfoolsinvisible2020mouth",
+            "palette": 0
+        },
+        {
+            "id": "hair_front-n_malenew01",
+            "palette": 1
+        },
+        {
+            "id": "hair_back-n_malenew01",
+            "palette": 1
+        },
+        {
+            "id": "eye-n_basic2018zanyeyes",
+            "palette": 7
+        },
+        {
+            "id": "eyebrow-n_21",
+            "palette": -1
+        },
+        {
+            "id": "handbag-n_bastilleday2018frenchflag",
+            "palette": -1
+        }
+    ],
+    "25": [
+        {
+            "id": "body-flesh",
+            "palette": 65
+        },
+        {
+            "id": "shirt-n_junedailyrewardscow2018cowtop",
+            "palette": -1
+        },
+        {
+            "id": "pants-n_junedailyrewardscow2018cowmpants",
+            "palette": -1
+        },
+        {
+            "id": "nose-n_01",
+            "palette": -1
+        },
+        {
+            "id": "glasses-n_registrationavatars2023billieglasses",
+            "palette": -1
+        },
+        {
+            "id": "shoes-n_cincodemayoshopandsale2022conchaslippers",
+            "palette": -1
+        },
+        {
+            "id": "mouth-n_aprilfoolsinvisible2020mouth",
+            "palette": 0
+        },
+        {
+            "id": "hair_front-n_malenew01",
+            "palette": 1
+        },
+        {
+            "id": "hair_back-n_malenew01",
+            "palette": 1
+        },
+        {
+            "id": "eye-n_basic2018zanyeyes",
+            "palette": 7
+        },
+        {
+            "id": "eyebrow-n_21",
+            "palette": -1
+        },
+        {
+            "id": "hat-n_junedailyrewardscow2018cowhood_1",
+            "palette": -1
+        },
+        {
+            "id": "bag-n_junedailyrewardscow2018cowbackpack",
+            "palette": -1
+        },
+        {
+            "id": "handbag-n_junedailyrewardscow2018milkbottle",
+            "palette": -1
+        }
+    ],
+    "ultranoob": [
+        {
+            "id": "body-flesh",
+            "palette": 0
+        },
+        {
+            "id": "shirt-n_room22109plaidjacket",
+            "palette": 0
+        },
+        {
+            "id": "pants-n_starteritems2019cuffedjeanswhite",
+            "palette": 0
+        },
+        {
+            "id": "hair_front-n_malenew15",
+            "palette": 1
+        },
+        {
+            "id": "hair_back-n_malenew15",
+            "palette": 1
+        },
+        {
+            "id": "eye-n_basic2018malesquare",
+            "palette": 7
+        },
+        {
+            "id": "eyebrow-n_basic2018newbrows15",
+            "palette": 0
+        },
+        {
+            "id": "nose-n_03",
+            "palette": 0
+        },
+        {
+            "id": "mouth-n_01",
+            "palette": -1
+        },
+        {
+            "id": "shoes-n_room32019socksneakersgrey",
+            "palette": 0
+        }
+    ],
+    "xmas": [
+        {
+            "id": "body-flesh",
+            "palette": 0
+        },
+        {
+            "id": "nose-n_01",
+            "palette": 0
+        },
+        {
+            "id": "freckle-n_basic2018freckle22",
+            "palette": 0
+        },
+        {
+            "id": "shirt-n_sweatercontest2017uglycatsweater",
+            "palette": -1
+        },
+        {
+            "id": "shorts-m_plaid",
+            "palette": -1
+        },
+        {
+            "id": "face_hair-n_newbasicfacehairupper17",
+            "palette": 39
+        },
+        {
+            "id": "face_hair-n_2020recolorbathtimebubblebeard",
+            "palette": 39
+        },
+        {
+            "id": "mouth-n_01",
+            "palette": -1
+        },
+        {
+            "id": "hair_front-n_malenew22",
+            "palette": 39
+        },
+        {
+            "id": "hair_back-n_malenew22",
+            "palette": 39
+        },
+        {
+            "id": "shoes-n_room12019bootsbrown",
+            "palette": 0
+        },
+        {
+            "id": "bag-n_lunarnewyearaltics2024dragonjacket",
+            "palette": 0
+        },
+        {
+            "id": "bag-n_scanengerhunt2020regalcape",
+            "palette": 0
+        },
+        {
+            "id": "eye-n_basic2018malerounddroopy",
+            "palette": 7
+        },
+        {
+            "id": "eyebrow-n_01",
+            "palette": 39
+        }
+    ],
+    "zin": [
+        {
+            "id": "body-flesh",
+            "palette": 66
+        },
+        {
+            "id": "mouth-n_aprilfoolsinvisible2020mouth",
+            "palette": 2
+        },
+        {
+            "id": "hair_front-n_basic2018straightbluntbangs",
+            "palette": 45
+        },
+        {
+            "id": "hair_back-n_basic2018straighthighpony",
+            "palette": 45
+        },
+        {
+            "id": "eye-n_basic2018femaleround",
+            "palette": 7
+        },
+        {
+            "id": "eyebrow-n_08",
+            "palette": 50
+        },
+        {
+            "id": "nose-n_01",
+            "palette": 0
+        },
+        {
+            "id": "blush-n_salonshop2018blush",
+            "palette": 0
+        },
+        {
+            "id": "shirt-n_starteritems2019femtshirtblack",
+            "palette": 0
+        },
+        {
+            "id": "pants-n_starteritems2019cuffedshortsblack",
+            "palette": 0
+        },
+        {
+            "id": "shoes-n_room12019sneakersblack",
+            "palette": 0
+        }
+    ],
+    "26": [
+        {
+            "id": "body-flesh",
+            "palette": 0
+        },
+        {
+            "id": "eye-n_octhrsupport2024almond",
+            "palette": 0
+        },
+        {
+            "id": "eyebrow-n_octhrsupport2024brashedbrows",
+            "palette": 0
+        },
+        {
+            "id": "hair_front-n_octhrsupport2024halfgrabshort",
+            "palette": 0
+        },
+        {
+            "id": "hair_back-n_octhrsupport2024halfgrabshort",
+            "palette": 0
+        },
+        {
+            "id": "hat-n_octhrsupport2024pinkcirculedglasses",
+            "palette": 0
+        },
+        {
+            "id": "mouth-n_octhrsupport2024sweetlips",
+            "palette": 0
+        },
+        {
+            "id": "hat-n_octhrsupport2024pinkcap",
+            "palette": 0
+        },
+        {
+            "id": "shirt-n_octhrsupport2024pinkshirtnskirt",
+            "palette": 0
+        },
+        {
+            "id": "bag-n_octhrsupport2024whiteheartbag",
+            "palette": 0
+        },
+        {
+            "id": "shoes-n_octhrsupport2024pinkplatformwhitepantys",
+            "palette": 0
+        },
+        {
+            "id": "freckle-n_basic2018freckle22",
+            "palette": 0
+        },
+        {
+            "id": "nose-n_octhrsupport2024blushednose",
+            "palette": 0
+        },
+        {
+            "id": "freckle-n_friendlymonstersmarchskypass2022friendlyblush",
+            "palette": 0
+        }
+    ],
+    "27": [
+        {
+            "id": "body-flesh",
+            "palette": 1
+        },
+        {
+            "id": "eye-n_registrationavatars2023gymgirleyes",
+            "palette": 17
+        },
+        {
+            "id": "nose-n_01",
+            "palette": 0
+        },
+        {
+            "id": "mouth-n_aprilfoolsinvisible2020mouth",
+            "palette": 10
+        },
+        {
+            "id": "freckle-n_basic2018freckle22",
+            "palette": 0
+        },
+        {
+            "id": "blush-n_salonshop2018blush",
+            "palette": 0
+        },
+        {
+            "id": "freckle-n_friendlymonstersmarchskypass2022friendlyblush",
+            "palette": 0
+        },
+        {
+            "id": "eyebrow-n_08",
+            "palette": 71
+        },
+        {
+            "id": "hair_front-n_basic2018wavylowpart",
+            "palette": 70
+        },
+        {
+            "id": "hair_back-f_17",
+            "palette": 70
+        },
+        {
+            "id": "shirt-n_chaseitems2024shorttopcandypink",
+            "palette": 0
+        },
+        {
+            "id": "hat-n_dailyquest2024bowpink",
+            "palette": 0
+        },
+        {
+            "id": "skirt-n_chaseitems2024shortskirtcandypink",
+            "palette": 0
+        },
+        {
+            "id": "sock-n_dailyquest2024stripedsockspink",
+            "palette": 0
+        },
+        {
+            "id": "necklace-n_dailyquestv22024bownecklace",
+            "palette": 0
+        },
+        {
+            "id": "glasses-n_registrationavatars2023billieglasses",
+            "palette": 0
+        },
+        {
+            "id": "bag-n_registrationavatars2023pinkbag",
+            "palette": 0
+        }
+    ],
+    "28": [
+        {
+            "id": "body-flesh",
+            "palette": 27
+        },
+        {
+            "id": "nose-n_01",
+            "palette": 0
+        },
+        {
+            "id": "mouth-n_amethystdailyrewards2020chainmouth",
+            "palette": -1
+        },
+        {
+            "id": "eyes-n_virgo2019virgoamythesteyes",
+            "palette": -1
+        },
+        {
+            "id": "shirt-m_suit_black",
+            "palette": -1
+        },
+        {
+            "id": "earrings-n_amethystdailyrewards2020amethystearrings",
+            "palette": -1
+        },
+        {
+            "id": "pants-n_starteritems2019cuffedjeansblack",
+            "palette": -1
+        },
+        {
+            "id": "bag-n_sapphiredailies2020sapphirestones",
+            "palette": -1
+        },
+        {
+            "id": "eyebrow-n_02",
+            "palette": -1
+        },
+        {
+            "id": "bag-n_amethystdailyrewards2020amethystwings",
+            "palette": -1
+        },
+        {
+            "id": "hair_front-n_malenew23",
+            "palette": 1
+        },
+        {
+            "id": "hair_back-n_malenew23",
+            "palette": 1
+        },
+        {
+            "id": "shoes-n_room12019bootsblack",
+            "palette": -1
+        }
+    ],
+    "29": [
+        {
+            "id": "body-flesh",
+            "palette": 0
+        },
+        {
+            "id": "eye-m_12b",
+            "palette": 7
+        },
+        {
+            "id": "eyebrow-halloweenskypass2021lightbrows",
+            "palette": 1
+        },
+        {
+            "id": "nose-n_01",
+            "palette": 0
+        },
+        {
+            "id": "shirt-n_copgrab2019sexycop",
+            "palette": -1
+        },
+        {
+            "id": "hair_front-n_copgrab2019butch",
+            "palette": 1
+        },
+        {
+            "id": "hair_back-n_copgrab2019butch",
+            "palette": 1
+        },
+        {
+            "id": "mouth-basic2018grin",
+            "palette": -1
+        },
+        {
+            "id": "shoes-n_room12019bootsblack",
+            "palette": -1
+        },
+        {
+            "id": "pants-n_copgrab2019pants",
+            "palette": -1
+        }
+    ],
+    "30": [
+        {
+            "id": "body-flesh",
+            "palette": 1
+        },
+        {
+            "id": "freckle-n_basic2018freckle36",
+            "palette": 0
+        },
+        {
+            "id": "mouth-n_aprilfoolsinvisible2020mouth",
+            "palette": 0
+        },
+        {
+            "id": "hair_back-n_pococorewards2020magicalundercut",
+            "palette": 6
+        },
+        {
+            "id": "nose-n_01",
+            "palette": 0
+        },
+        {
+            "id": "hair_front-n_malenew15",
+            "palette": 6
+        },
+        {
+            "id": "bag-n_westerncountrymusic2021whitepatternedguitar",
+            "palette": 0
+        },
+        {
+            "id": "pants-n_westerncountrymusic2021patternedjeans",
+            "palette": 0
+        },
+        {
+            "id": "shoes-n_westerncountrymusic2021cowboypatternedboots",
+            "palette": 0
+        },
+        {
+            "id": "eye-n_basic2018zanyeyes",
+            "palette": 0
+        },
+        {
+            "id": "eyebrow-n_basic2018newbrows11",
+            "palette": 0
+        },
+        {
+            "id": "shirt-n_westerncountrymusic2021redfrilledshirt",
+            "palette": 0
+        }
+    ],
+    "32": [
+        {
+            "id": "body-flesh",
+            "palette": 1
+        },
+        {
+            "id": "eye-n_octhrsupport2024almond",
+            "palette": 38
+        },
+        {
+            "id": "freckle-n_basic2018freckle22",
+            "palette": 14
+        },
+        {
+            "id": "eyebrow-n_08",
+            "palette": 80
+        },
+        {
+            "id": "nose-n_01",
+            "palette": 0
+        },
+        {
+            "id": "mouth-n_octhrsupport2024sweetlips",
+            "palette": 10
+        },
+        {
+            "id": "skirt-n_halloweencandy2019tootsieskirt",
+            "palette": -1
+        },
+        {
+            "id": "shirt-n_halloweencandy2019tootsietop",
+            "palette": -1
+        },
+        {
+            "id": "bag-n_halloweencandy2019chocolatebarbag",
+            "palette": -1
+        },
+        {
+            "id": "hair_back-n_spookifyone2024kjeyztails",
+            "palette": 80
+        },
+        {
+            "id": "hair_front-n_basic2018pigtailpart",
+            "palette": 80
+        },
+        {
+            "id": "shoes-n_sneakerscanvas_tan",
+            "palette": -1
+        }
+    ],
+    "31": [
+        {
+            "id": "body-flesh",
+            "palette": 65
+        },
+        {
+            "id": "shirt-n_electionsuitwhite",
+            "palette": -1
+        },
+        {
+            "id": "pants-n_electionpantswhite",
+            "palette": -1
+        },
+        {
+            "id": "nose-n_01",
+            "palette": -1
+        },
+        {
+            "id": "glasses-n_registrationavatars2023billieglasses",
+            "palette": -1
+        },
+        {
+            "id": "shoes-n_whitedans",
+            "palette": -1
+        },
+        {
+            "id": "mouth-n_aprilfoolsinvisible2020mouth",
+            "palette": 0
+        },
+        {
+            "id": "hair_front-n_malenew01",
+            "palette": 1
+        },
+        {
+            "id": "hair_back-n_malenew01",
+            "palette": 1
+        },
+        {
+            "id": "eye-n_basic2018zanyeyes",
+            "palette": 7
+        },
+        {
+            "id": "eyebrow-n_21",
+            "palette": -1
+        }
+    ],
+    "33": [
+        {
+            "id": "body-flesh",
+            "palette": 65
+        },
+        {
+            "id": "shirt-n_electionsuitdark",
+            "palette": -1
+        },
+        {
+            "id": "pants-n_electionpantsdark",
+            "palette": -1
+        },
+        {
+            "id": "nose-n_01",
+            "palette": -1
+        },
+        {
+            "id": "glasses-n_registrationavatars2023billieglasses",
+            "palette": -1
+        },
+        {
+            "id": "shoes-n_2016artistloafers",
+            "palette": -1
+        },
+        {
+            "id": "mouth-n_aprilfoolsinvisible2020mouth",
+            "palette": 0
+        },
+        {
+            "id": "hair_front-n_malenew01",
+            "palette": 1
+        },
+        {
+            "id": "hair_back-n_malenew01",
+            "palette": 1
+        },
+        {
+            "id": "eye-n_basic2018zanyeyes",
+            "palette": 7
+        },
+        {
+            "id": "eyebrow-n_21",
+            "palette": -1
+        }
+    ],
+    "34": [
+        {
+            "id": "body-flesh",
+            "palette": 1
+        },
+        {
+            "id": "eye-m_01b",
+            "palette": 0
+        },
+        {
+            "id": "mouth-n_07",
+            "palette": -1
+        },
+        {
+            "id": "hair_front-m_09",
+            "palette": 4
+        },
+        {
+            "id": "hair_back-m_09",
+            "palette": 4
+        },
+        {
+            "id": "eyebrow-n_06",
+            "palette": 4
+        },
+        {
+            "id": "nose-n_03_b",
+            "palette": 0
+        },
+        {
+            "id": "shirt-n_australiaday2019australiashirt",
+            "palette": 0
+        },
+        {
+            "id": "pants-n_starteritems2019cuffedjeanswhite",
+            "palette": 0
+        },
+        {
+            "id": "shoes-n_room12019sneakersblack",
+            "palette": 0
+        },
+        {
+            "id": "hat-n_australiaday2019croccodiledundeehat_1",
+            "palette": 0
+        },
+        {
+            "id": "handbag-n_australiaday2019kangaroobuddy",
+            "palette": 0
+        }
+    ],
+    "35": [
+        {
+            "id": "body-flesh",
+            "amount": 1,
+            "palette": 1
+        },
+        {
+            "id": "mouth-n_aprilfoolsinvisible2020mouth",
+            "amount": 1,
+            "palette": -1
+        },
+        {
+            "id": "hair_front-n_casualteenskypass2021shortcurls",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "pants-n_septemberdailies2017orangepants",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "shirt-n_septemberdailies2017orangetop",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "hair_back-n_casualteenskypass2021shortcurls",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "hat-n_septemberdailies2017foxhood_1",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "eye-n_aprilfoolsinvisible2020eyes",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "sock-novemberdailies2021yellowthighhighsocks",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "nose-n_aprilfoolsinvisible2020nose",
+            "amount": 1,
+            "palette": 0
+        }
+    ],
+    "36": [
+        {
+            "id": "body-flesh",
+            "amount": 1,
+            "palette": 1
+        },
+        {
+            "id": "mouth-basic2018unimpressed",
+            "amount": 1,
+            "palette": -1
+        },
+        {
+            "id": "nose-n_01",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "shirt-n_eidshop2021colorchangingkurta",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "pants-n_eidshop2020salwarpants",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "shoes-n_swimwear2018whiteslides",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "hair_front-m_09",
+            "amount": 1,
+            "palette": 1
+        },
+        {
+            "id": "hair_back-m_09",
+            "amount": 1,
+            "palette": 1
+        },
+        {
+            "id": "eyebrow-n_basic2018newbrows03",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "eye-n_animecollection2018bishoneneyes",
+            "amount": 1,
+            "palette": 7
+        },
+        {
+            "id": "bag-n_room32019sidebagblack",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "watch-n_room32019blackwatch",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "glasses-n_registrationavatars2023billieglasses",
+            "amount": 1,
+            "palette": 0
+        }
+    ],
+    "37": [
+        {
+            "id": "body-flesh",
+            "amount": 1,
+            "palette": 1
+        },
+        {
+            "id": "eyebrow-n_12",
+            "amount": 1,
+            "palette": -1
+        },
+        {
+            "id": "hair_front-n_malenew04",
+            "amount": 1,
+            "palette": 1
+        },
+        {
+            "id": "eye-m_12b",
+            "amount": 1,
+            "palette": 14
+        },
+        {
+            "id": "nose-n_01",
+            "amount": 1,
+            "palette": -1
+        },
+        {
+            "id": "shirt-n_room22109plaidjacket",
+            "amount": 1,
+            "palette": -1
+        },
+        {
+            "id": "pants-n_room32019rippedpantswhite",
+            "amount": 1,
+            "palette": -1
+        },
+        {
+            "id": "sock-n_starteritems2020blacksocks",
+            "amount": 1,
+            "palette": -1
+        },
+        {
+            "id": "shoes-n_whitedans",
+            "amount": 1,
+            "palette": -1
+        },
+        {
+            "id": "bag-n_youinbloom2025pinrose",
+            "amount": 1,
+            "palette": -1
+        },
+        {
+            "id": "mouth-n_aprilfoolsinvisible2020mouth",
+            "amount": 1,
+            "palette": -1
+        },
+        {
+            "id": "handbag-n_dailyquest2025kireylovewatch",
+            "amount": 1,
+            "palette": -1
+        },
+        {
+            "id": "hair_back-n_viperassassingrab2024maschair",
+            "amount": 1,
+            "palette": 1
+        },
+        {
+            "id": "necklace-n_poppianawintercollection2023knitscarfcream",
+            "amount": 1,
+            "palette": -1
+        },
+        {
+            "id": "tattoo-n_authenticallyyouudc2024zimtopsurgetats",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "gloves-n_diamonddailies2020ring",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "freckle-n_skypasspunk2021scalptattoo",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "glasses-n_10",
+            "amount": 1,
+            "palette": 0
+        }
+    ],
+    "38": [
+        {
+            "id": "hair_front-n_octhrsupport2024halfgrabshort",
+            "amount": 1,
+            "palette": 6
+        },
+        {
+            "id": "hair_back-n_hrfashionweek2025set3divinewaves",
+            "amount": 1,
+            "palette": 6
+        },
+        {
+            "id": "body-flesh",
+            "amount": 1,
+            "palette": 22
+        },
+        {
+            "id": "eye-n_octhrsupport2024almond",
+            "amount": 1,
+            "palette": 5
+        },
+        {
+            "id": "freckle-n_basic2018freckle22",
+            "amount": 1,
+            "palette": 14
+        },
+        {
+            "id": "eyebrow-n_08",
+            "amount": 1,
+            "palette": 1
+        },
+        {
+            "id": "nose-n_01",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "mouth-n_octhrsupport2024sweetlips",
+            "amount": 1,
+            "palette": 10
+        },
+        {
+            "id": "shirt-n_octhrsupport2024pinkshirtnskirt",
+            "amount": 1,
+            "palette": -1
+        },
+        {
+            "id": "shoes-n_whitedans",
+            "amount": 1,
+            "palette": -1
+        },
+        {
+            "id": "shorts-f_dealershortsred",
+            "amount": 1,
+            "palette": -1
+        }
+    ],
+    "39": [
+        {
+            "id": "body-flesh",
+            "amount": 1,
+            "palette": 38
+        },
+        {
+            "id": "nose-n_01",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "mouth-n_aprilfoolsinvisible2020mouth",
+            "amount": 1,
+            "palette": -1
+        },
+        {
+            "id": "eye-n_registrationavatars2023demonguyeyes",
+            "amount": 1,
+            "palette": 7
+        },
+        {
+            "id": "freckle-n_basic2018freckle22",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "freckle-n_registrationavatars2023contour",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "glasses-n_junef2pcollection2024glassesblack",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "tattoo-n_weirdstuffsale2022zerooneonetattoo",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "hair_front-m_09",
+            "amount": 1,
+            "palette": 1
+        },
+        {
+            "id": "hair_back-n_pococorewards2020magicalundercut",
+            "amount": 1,
+            "palette": 1
+        },
+        {
+            "id": "eyebrow-n_dailyquest2024cutbrows",
+            "amount": 1,
+            "palette": 1
+        },
+        {
+            "id": "shoes-maygifts2024flowersneaks",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "pants-n_gothanchorstore2022basicblackshorts",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "shirt-m_polo_bwstripe",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "gloves-n_salonshop2018blacknails",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "handbag-n_copgrab2019club",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "handbag-n_dailyquest2025kireylovewatch",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "freckle-n-scaremaze2022staples",
+            "amount": 1,
+            "palette": 0
+        }
+    ],
+    "40": [
+        {
+            "id": "body-flesh",
+            "amount": 1,
+            "palette": 26
+        },
+        {
+            "id": "eye-n_basic2018malesquaresleepy",
+            "amount": 1,
+            "palette": 7
+        },
+        {
+            "id": "eyebrow-n_basic2018newbrows07",
+            "amount": 1,
+            "palette": 1
+        },
+        {
+            "id": "hair_back-n_malenew05",
+            "amount": 1,
+            "palette": 1
+        },
+        {
+            "id": "hair_front-n_malenew05",
+            "amount": 1,
+            "palette": 1
+        },
+        {
+            "id": "mouth-basic2018lollipop",
+            "amount": 1,
+            "palette": 1
+        },
+        {
+            "id": "sock-n_starteritems2020blacksocks",
+            "amount": 1,
+            "palette": 1
+        },
+        {
+            "id": "nose-n_basic2018newnose16",
+            "amount": 1,
+            "palette": 1
+        },
+        {
+            "id": "shirt-n_junepearldailies2020pearldenimjacket",
+            "amount": 1,
+            "palette": 1
+        },
+        {
+            "id": "hat-n_hccchristmas2024coal",
+            "amount": 1,
+            "palette": 1
+        },
+        {
+            "id": "handbag-n_room12019iphoneblack",
+            "amount": 1,
+            "palette": 1
+        },
+        {
+            "id": "pants-n_junepearldailies2020pearljeans",
+            "amount": 1,
+            "palette": 1
+        },
+        {
+            "id": "shoes-n_junepearldailies2020pearlkicks",
+            "amount": 1,
+            "palette": 1
+        }
+    ],
+    "41": [
+        {
+            "id": "body-flesh",
+            "amount": 1,
+            "palette": 1
+        },
+        {
+            "id": "eyebrow-n_06",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "shirt-n_room12019sweaterwithbuttondowngrey",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "pants-n_room12019formalslackskhaki",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "shoes-n_room12019sneakersblack",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "eye-m_12b",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "mouth-basic2018chippermouth",
+            "amount": 1,
+            "palette": -1
+        },
+        {
+            "id": "nose-n_03_b",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "hair_front-n_malenew04",
+            "amount": 1,
+            "palette": 4
+        },
+        {
+            "id": "hair_back-n_malenew05",
+            "amount": 1,
+            "palette": 4
+        }
+    ],
+    "42": [
+        {
+            "id": "body-flesh",
+            "amount": 1,
+            "palette": 65
+        },
+        {
+            "id": "shirt-n_promreward201721jstreettop",
+            "amount": 1,
+            "palette": -1
+        },
+        {
+            "id": "pants-n_electionpantswhite",
+            "amount": 1,
+            "palette": -1
+        },
+        {
+            "id": "nose-n_01",
+            "amount": 1,
+            "palette": -1
+        },
+        {
+            "id": "glasses-n_registrationavatars2023billieglasses",
+            "amount": 1,
+            "palette": -1
+        },
+        {
+            "id": "shoes-n_whitedans",
+            "amount": 1,
+            "palette": -1
+        },
+        {
+            "id": "mouth-n_aprilfoolsinvisible2020mouth",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "hair_front-n_malenew01",
+            "amount": 1,
+            "palette": 1
+        },
+        {
+            "id": "hair_back-n_malenew01",
+            "amount": 1,
+            "palette": 1
+        },
+        {
+            "id": "eye-n_basic2018zanyeyes",
+            "amount": 1,
+            "palette": 7
+        },
+        {
+            "id": "eyebrow-n_21",
+            "amount": 1,
+            "palette": -1
+        }
+    ],
+    "43": [
+        {
+            "id": "body-flesh",
+            "amount": 1,
+            "palette": 27
+        },
+        {
+            "id": "shirt-n_duckdailyrewards2018ducktop",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "pants-n_underwearupdate2024stringundiesnude",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "hat-n_duckdailyrewards2018hoodiehat_1",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "eyebrow-n_salonshop2018fashionbrows",
+            "amount": 1,
+            "palette": 1
+        },
+        {
+            "id": "eye-n_basic2018dolleyes",
+            "amount": 1,
+            "palette": 10
+        },
+        {
+            "id": "nose-n_01",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "mouth-basic2018smirk",
+            "amount": 1,
+            "palette": 8
+        },
+        {
+            "id": "hair_front-n_arcticfriendsskypass2022frozentipsmale",
+            "amount": 1,
+            "palette": 5
+        },
+        {
+            "id": "hair_back-n_starstruckudcrewards022023alticslonghair",
+            "amount": 1,
+            "palette": 5
+        },
+        {
+            "id": "shoes-n_2017bathtimeduckshoes",
+            "amount": 1,
+            "palette": 0
+        }
+    ],
+    "44": [
+        {
+            "id": "body-flesh",
+            "amount": 1,
+            "palette": 26
+        },
+        {
+            "id": "eye-n_basic2018starryeye",
+            "amount": 1,
+            "palette": 1
+        },
+        {
+            "id": "eyebrow-n_basic2018newbrows13",
+            "amount": 1,
+            "palette": 1
+        },
+        {
+            "id": "hair_front-n_malenew04",
+            "amount": 1,
+            "palette": 1
+        },
+        {
+            "id": "hair_back-n_malenew04",
+            "amount": 1,
+            "palette": 1
+        },
+        {
+            "id": "nose-n_19",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "mouth-basic2018thinpeaked",
+            "amount": 1,
+            "palette": -1
+        },
+        {
+            "id": "shirt-n_animecollection2018ninjajacket",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "freckle-n_basic2018freckle37",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "shoes-n_room12019sneakersblack",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "pants-n_starteritems2019cuffedjeansblack",
+            "amount": 1,
+            "palette": 0
+        }
+    ],
+    "45": [
+        {
+            "id": "body-flesh",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "hair_front-f_10",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "hair_back-n_muthurfinalgirls2025_finalgirlcut",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "nose-n_01",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "eyebrow-n_20",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "mouth-n_aprilfoolsinvisible2020mouth",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "shirt-n_seasonpass2025set1femwhiteshirt",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "pants-n_ytwoksummerbasics2025pantsblack",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "shoes-n_seasonpass2025set1heelssocks",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "eye-n_pineapplegrab2021pineapplelids",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "freckle-n_registrationavatars2023contour",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "hat-n_demonacademiaskypass2022demonblindfold",
+            "amount": 1,
+            "palette": 0
+        }
+    ],
+    "46": [
+        {
+            "id": "body-flesh",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "hair_front-m_03",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "hair_back-m_03",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "nose-n_01",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "eyebrow-n_dailyquest2024cutbrows",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "mouth-n_aprilfoolsinvisible2020mouth",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "shirt-n_demonacademiaskypass2022demonacademycapeandshirt",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "pants-n_demonacademiaskypass2022academypants",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "shoes-n_registrationavatars2023gothgirlshoes",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "eye-vip_n_04",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "freckle-n_skunkdailyrewards2018_skunkstripe",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "handbag-n_demonacademiaskypass2022demonspellbook",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "bag-n_sapphiredailies2020sapphirenecklace",
+            "amount": 1,
+            "palette": 0
+        }
+    ],
+    "47": [
+        {
+            "id": "body-flesh",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "shirt-n_lifeguard2017hoddie",
+            "amount": 1,
+            "palette": -1
+        },
+        {
+            "id": "pants-n_lifeguard2017shorts",
+            "amount": 1,
+            "palette": -1
+        },
+        {
+            "id": "hat-n_lifeguard2017lifeguardbighat",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "handbag-n_lifeguard2017bouyant",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "shoes-n_lifeguard2017shoes",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "mouth-f_09",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "hair_front-m_22",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "hair_back-m_22",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "eye-m_01b",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "nose-n_dailyquest2025kireylovereal",
+            "amount": 1,
+            "palette": 0
+        }
+    ],
+    "48": [
+        {
+            "id": "body-flesh",
+            "amount": 1,
+            "palette": -1
+        },
+        {
+            "id": "nose-n_dailyquest2025kireylovereal",
+            "amount": 1,
+            "palette": -1
+        },
+        {
+            "id": "eyebrow-n_dailyquest2024cutbrows",
+            "amount": 1,
+            "palette": -1
+        },
+        {
+            "id": "mouth-n_januaryskypassjoetta2023casettemouth",
+            "amount": 1,
+            "palette": -1
+        },
+        {
+            "id": "shirt-n_pastelgothgrab2020overalls",
+            "amount": 1,
+            "palette": -1
+        },
+        {
+            "id": "pants-n_pastelgothgrab2020overalls",
+            "amount": 1,
+            "palette": -1
+        },
+        {
+            "id": "shoes-n_pastelgothgrab2020purplelaces",
+            "amount": 1,
+            "palette": -1
+        },
+        {
+            "id": "eye-n_hr4release2023celebrationeyes",
+            "amount": 1,
+            "palette": -1
+        },
+        {
+            "id": "freckle-n_julyf2p2024tomatocheeks",
+            "amount": 1,
+            "palette": -1
+        },
+        {
+            "id": "hat-n_pastelgothbubblegrabrecolor2022bathoodie",
+            "amount": 1,
+            "palette": -1
+        },
+        {
+            "id": "hair_back-n_hrideasfundedudc2025strxwbrryxmaneatercurl",
+            "amount": 1,
+            "palette": -1
+        }
+    ],
+    "49": [
+        {
+            "id": "body-flesh",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "eye-n_basic2018dolleyes",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "nose-n_basic2018newnose20",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "freckle-n_basic2018freckle22",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "bag-n_youinbloom2025pinpeonies",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "shirt-n_leodailies19leotop",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "pants-n_leodailies19leobottoms",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "hat-n_leodailies19lionears",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "handbag-n_leodailies19leobuddy",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "glasses-n_leodailies19orangeshades",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "bag-n_leodailies19liontail",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "necklace-n_room12019necklace",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "shoes-n_room12019bootsbrown",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "hair_front-n_basic2018straightbluntbangs",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "hair_back-n_kpopspiritslayers2025set2cutelowbunshair",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "eyebrow-n_08",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "mouth-n_leodailies19kittymouth",
+            "amount": 1,
+            "palette": 0
+        }
+    ],
+    "50": [
+        {
+            "id": "body-flesh",
+            "amount": 1,
+            "palette": 24
+        },
+        {
+            "id": "shirt-n_imagepositivity2023thickstripedhoodedtshirt",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "hair_front-m_19",
+            "amount": 1,
+            "palette": 1
+        },
+        {
+            "id": "hair_back-n_dailyquestv22024hair3",
+            "amount": 1,
+            "palette": 1
+        },
+        {
+            "id": "eye-m_21b",
+            "amount": 1,
+            "palette": 7
+        },
+        {
+            "id": "eyebrow-halloweenskypass2021lightbrows",
+            "amount": 1,
+            "palette": 1
+        },
+        {
+            "id": "mouth-n_06",
+            "amount": 1,
+            "palette": 26
+        },
+        {
+            "id": "nose-n_01",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "shoes-n_whitedans",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "pants-n_room32019longshortswithsocksblack",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "handbag-n_fathersday2019_beercan",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "necklace-n_muthurfuthuritduo2023necklace",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "necklace-n_dailyquestoutfitnov2024chainnecklace",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "hat-n_dailyquestv22024spikeygoggles",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "sock-n_starteritems2020blacksocks",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "hat-n_skypassnov2021eyepatch",
+            "amount": 1,
+            "palette": 0
+        }
+    ],
+    "51": [
+        {
+            "id": "body-flesh",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "hair_front-n_arcticfriendsskypass2022frozentipsmale",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "hair_back-n_arcticfriendsskypass2022frozentipsmale",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "nose-n_01",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "eyebrow-n_dailyquest2024cutbrows",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "mouth-n_aprilfoolsinvisible2020mouth",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "shirt-n_electionsuitwhite",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "pants-n_electionpantswhite",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "shoes-n_chaseitems2024sneakersallwhite",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "eye-n_decturquoise2020turquoiseeyes",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "freckle-n_registrationavatars2023contour",
+            "amount": 1,
+            "palette": 0
+        }
+    ],
+    "52": [
+        {
+            "id": "body-flesh",
+            "amount": 1,
+            "palette": 12
+        },
+        {
+            "id": "shirt-n_weddingbubblegrab2022blackblazershirtopen",
+            "amount": 1,
+            "palette": -1
+        },
+        {
+            "id": "pants-n_weddingbubblegrab2022blackcigarettepants",
+            "amount": 1,
+            "palette": -1
+        },
+        {
+            "id": "nose-n_01_b",
+            "amount": 1,
+            "palette": -1
+        },
+        {
+            "id": "watch-n_room32019blackwatch",
+            "amount": 1,
+            "palette": -1
+        },
+        {
+            "id": "shoes-n_room22019tallsocks",
+            "amount": 1,
+            "palette": -1
+        },
+        {
+            "id": "shoes-n_starteritems2018conversewhite",
+            "amount": 1,
+            "palette": -1
+        },
+        {
+            "id": "freckle-n_basic2018freckle22",
+            "amount": 1,
+            "palette": -1
+        },
+        {
+            "id": "mouth-basic2018smirk",
+            "amount": 1,
+            "palette": 3
+        },
+        {
+            "id": "glasses-n_registrationavatars2023billieglasses",
+            "amount": 1,
+            "palette": 1
+        },
+        {
+            "id": "hair_front-n_malenew04",
+            "amount": 1,
+            "palette": 70
+        },
+        {
+            "id": "hair_back-n_malenew04",
+            "amount": 1,
+            "palette": 70
+        },
+        {
+            "id": "eye-n_basic2018malediamondsleepy",
+            "amount": 1,
+            "palette": 2
+        },
+        {
+            "id": "eyebrow-n_06",
+            "amount": 1,
+            "palette": -1
+        }
+    ],
+    "53": [
+        {
+            "id": "body-flesh",
+            "amount": 1,
+            "palette": 1
+        },
+        {
+            "id": "eye-anime_05",
+            "amount": 1,
+            "palette": 15
+        },
+        {
+            "id": "mouth-n_leodailies19kittymouth",
+            "amount": 1,
+            "palette": 8
+        },
+        {
+            "id": "nose-n_basic2018newnose20",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "shoes-n_room12019hightopsblack",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "fullsuit-monsterbubblegrab2020cat",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "hair_front-n_animecollection2018coolguyhair",
+            "amount": 1,
+            "palette": 39
+        },
+        {
+            "id": "hair_back-n_animecollection2018coolguyhair",
+            "amount": 1,
+            "palette": 39
+        },
+        {
+            "id": "eyebrow-n_dailyquest2024cutbrows",
+            "amount": 1,
+            "palette": 1
+        }
+    ],
+    "54": [
+        {
+            "id": "body-flesh",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "eyebrow-n_aprilfoolsinvisible2020eyebrows",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "eye-n_aprilfoolsinvisible2020eyes",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "mouth-n_aprilfoolsinvisible2020mouth",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "shirt-n_wakeupudcskypass2023dashvipernewspaper",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "nose-n_01",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "hair_front-n_malenew14",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "pants-n_registrationavatars2023furrypants",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "sock-n_starteritems2020whitesocks",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "hair_back-n_hrideasfundedudc2025twinflameriotshag",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "shoes-n_decemberskypass2021crocsaccountbound",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "bag-n_janskypassCozy2022cozystringlightsaccountbound",
+            "amount": 1,
+            "palette": 0
+        }
+    ],
+    "55": [
+        {
+            "id": "body-flesh",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "shirt-n_electionsuitdark",
+            "amount": 1,
+            "palette": -1
+        },
+        {
+            "id": "pants-n_electionpantsdark",
+            "amount": 1,
+            "palette": -1
+        },
+        {
+            "id": "hair_front-m_09",
+            "amount": 1,
+            "palette": 1
+        },
+        {
+            "id": "hair_back-n_pococorewards2020magicalundercut",
+            "amount": 1,
+            "palette": 1
+        },
+        {
+            "id": "shoes-n_2016teachershoes",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "mouth-basic2018thinround",
+            "amount": 1,
+            "palette": 1
+        },
+        {
+            "id": "nose-n_basic2018newnose04",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "eyebrow-n_basic2018newbrows14",
+            "amount": 1,
+            "palette": 1
+        },
+        {
+            "id": "eye-m_12b",
+            "amount": 1,
+            "palette": 0
+        }
+    ],
+    "56": [
+        {
+            "id": "body-flesh",
+            "amount": 1,
+            "palette": 22
+        },
+        {
+            "id": "eye-n_octhrsupport2024almond",
+            "amount": 1,
+            "palette": 5
+        },
+        {
+            "id": "eyebrow-n_08",
+            "amount": 1,
+            "palette": 1
+        },
+        {
+            "id": "nose-n_01",
+            "amount": 1,
+            "palette": 0
+        },
+        {
+            "id": "mouth-n_octhrsupport2024sweetlips",
+            "amount": 1,
+            "palette": 1
+        },
+        {
+            "id": "shoes-n_whitedans",
+            "amount": 1,
+            "palette": -1
+        },
+        {
+            "id": "shorts-f_dealershortsred",
+            "amount": 1,
+            "palette": -1
+        },
+        {
+            "id": "pink",
+            "amount": 1,
+            "palette": -1
+        },
+        {
+            "id": "hair_front-n_basic2018straightbangslowpart",
+            "amount": 1,
+            "palette": 6
+        },
+        {
+            "id": "hair_back-n_hrfashionweek2025set3divinewaves",
+            "amount": 1,
+            "palette": 6
+        },
+        {
+            "id": "dress-n_impressionismgrab2020waterlilydress",
+            "amount": 1,
+            "palette": -1
+        },
+        {
+            "id": "pants-n_underwearupdate2024stringundiesblack",
+            "amount": 1,
+            "palette": -1
+        }
+    ],
+    "57": [
+        {
+            "id": "body-flesh",
+            "palette": 23
+        },
+        {
+            "id": "shirt-n_starteritems2019femtshirtwhite",
+            "palette": -1
+        },
+        {
+            "id": "skirt-n_starteritems2018whiteskirt",
+            "palette": -1
+        },
+        {
+            "id": "hair_back-n_basic2018wavymed",
+            "palette": 39
+        },
+        {
+            "id": "nose-n_01",
+            "palette": -1
+        },
+        {
+            "id": "hair_front-n_basic2019wavyflipdroop",
+            "palette": 39
+        },
+        {
+            "id": "freckle-n_basic2018freckle22",
+            "palette": -1
+        },
+        {
+            "id": "blush-f_blush01",
+            "palette": -1
+        },
+        {
+            "id": "sock-n_starteritems2020whitesocks",
+            "palette": -1
+        },
+        {
+            "id": "shoes-n_starteritems2018conversewhite",
+            "palette": -1
+        },
+        {
+            "id": "mouth-basic2018fullround",
+            "palette": 24
+        },
+        {
+            "id": "eye-n_basic2018dolleyes",
+            "palette": 7
+        },
+        {
+            "id": "eyebrow-n_08",
+            "palette": -1
+        }
+    ],
+    "58": [
+        {
+            "id": "body-flesh",
+            "palette": 0
+        },
+        {
+            "id": "dress-f_teadress",
+            "palette": -1
+        },
+        {
+            "id": "skirt-n_junepicnicudcskypass2023veradollprimaveradaisybottoms",
+            "palette": -1
+        },
+        {
+            "id": "shoes-n_2016teacherheels",
+            "palette": 0
+        },
+        {
+            "id": "hair_front-n_basic2018pulledbackbangs",
+            "palette": 23
+        },
+        {
+            "id": "hair_back-n_doodlekitchen2026valentinesbraids8",
+            "palette": 23
+        },
+        {
+            "id": "eye-n_octhrsupport2024almond",
+            "palette": 0
+        },
+        {
+            "id": "eyebrow-n_salonshop2018fashionbrows",
+            "palette": 14
+        },
+        {
+            "id": "mouth-n_octhrsupport2024sweetlips",
+            "palette": 2
+        },
+        {
+            "id": "nose-n_03",
+            "palette": 0
+        },
+        {
+            "id": "gloves-n_salonshop2018pinknails",
+            "palette": 0
+        },
+        {
+            "id": "hat-n_alleycat2026set2catpinrecolor",
+            "palette": 0
+        },
+        {
+            "id": "handbag-n_everydaybotanica2026set8bobatea",
+            "palette": 0
+        },
+        {
+            "id": "freckle-n_basic2018freckle22",
+            "palette": -1
+        }
+    ],
+    "59": [
+        {
+            "id": "body-flesh",
+            "palette": 27
+        },
+        {
+            "id": "nose-n_01",
+            "palette": 0
+        },
+        {
+            "id": "mouth-n_aprilfoolsinvisible2020mouth",
+            "palette": 24
+        },
+        {
+            "id": "handbag-n_dailyquest2025kireylovewatch",
+            "palette": 0
+        },
+        {
+            "id": "eye-m_12b",
+            "palette": 7
+        },
+        {
+            "id": "eyebrow-n_08",
+            "palette": 1
+        },
+        {
+            "id": "shirt-n_danhoodie",
+            "palette": 0
+        },
+        {
+            "id": "sock-n_augustskypassshoeriseudc2023feetwtoes",
+            "palette": 0
+        },
+        {
+            "id": "hair_front-n_animecollection2018coolguyhair",
+            "palette": 78
+        },
+        {
+            "id": "hair_back-n_animecollection2018coolguyhair",
+            "palette": 78
+        },
+        {
+            "id": "pants-n_room22019longcutoffsdenim",
+            "palette": 0
+        }
+    ],
+    "60": [
+        {
+            "id": "body-flesh",
+            "palette": 3
+        },
+        {
+            "id": "nose-n_01",
+            "palette": 0
+        },
+        {
+            "id": "freckle-n_registrationavatars2023contour",
+            "palette": 0
+        },
+        {
+            "id": "eyebrow-n_12",
+            "palette": 1
+        },
+        {
+            "id": "eye-n_registrationavatars2023gymgirleyes",
+            "palette": 22
+        },
+        {
+            "id": "shirt-n_maydailies2021cowprintcropjacket",
+            "palette": 0
+        },
+        {
+            "id": "skirt-n_maydailies2021cowprintskirt",
+            "palette": 0
+        },
+        {
+            "id": "shoes-n_westerncountrymusic2021darkcowboypatternedboots",
+            "palette": 0
+        },
+        {
+            "id": "mouth-basic2018downturnedfullpeaked",
+            "palette": 3
+        },
+        {
+            "id": "bag-n_junedailyrewardscow2018cowbackpack",
+            "palette": 0
+        },
+        {
+            "id": "hair_front-n_basic2018sidebangspulledback",
+            "palette": 1
+        },
+        {
+            "id": "hair_back-n_honoryourculturerewardspowii2021trenzasaztecas",
+            "palette": 1
+        }
+    ],
+    "61": [
+        {
+            "id": "body-flesh",
+            "palette": 65
+        },
+        {
+            "id": "shirt-n_electionsuitdark",
+            "palette": -1
+        },
+        {
+            "id": "pants-n_electionpantsdark",
+            "palette": -1
+        },
+        {
+            "id": "nose-n_01",
+            "palette": -1
+        },
+        {
+            "id": "glasses-n_registrationavatars2023billieglasses",
+            "palette": -1
+        },
+        {
+            "id": "shoes-n_2016artistloafers",
+            "palette": -1
+        },
+        {
+            "id": "mouth-n_aprilfoolsinvisible2020mouth",
+            "palette": 0
+        },
+        {
+            "id": "hair_front-n_malenew01",
+            "palette": 1
+        },
+        {
+            "id": "hair_back-n_malenew01",
+            "palette": 1
+        },
+        {
+            "id": "eye-n_basic2018zanyeyes",
+            "palette": 7
+        },
+        {
+            "id": "eyebrow-n_21",
+            "palette": -1
+        }
+    ]
+}
