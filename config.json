@@ -1,193 +1,121 @@
 [
   {
-    "name": "evert",
-    "room_id": "6aa89870388b50185b83d551",
-    "api_token": "de644fcdf0e06bebbecb880472f5bb554e33aed9fc5bd8f754578ac036205732",
-    "port": 5000,
+    "name": "vrnom",
+    "room_id": "6b0c1275f8e4a0bff91414c4",
+    "api_token": "49b7b8df025e8b49328988a907d157d731c0a2294767c97bdc257becd1134939",
+    "port": 5011,
     "owner_username": "ElPhantom",
-    "icecast_url": "icecast://source:JPywm08gAjSu@th-bkk03.altare.global:25817/lunit_radio.mp3",
+    "icecast_url": "icecast://source:Lg5eTXoknNXR@node6.quaxly.com:26092/shebly.mp3",
     "owners": [
       "ElPhantom",
-      "lunita_1_"
-    ],
-    "admins": [],
-    "moderators": [],
-    "vips": []
-  },
-  {
-    "name": "4h2",
-    "room_id": "6ad4624649bcc1fe1ef2719e",
-    "api_token": "6a3c888cc5db8e57f95e9368ce88476f8e3dbfa1ba0af0c910c26fab6acf20eb",
-    "port": 5003,
-    "owner_username": "ElPhantom",
-    "icecast_url": "icecast://source:SGgeIedFvFO3@th-bkk03.altare.global:25817/4h2.mp3",
-    "owners": [
-      "ElPhantom",
-      "4h2",
-      "user00xdrago"
+      "abbiebabxo"
     ],
     "admins": [],
     "moderators": [
-      "user00xdrago"
-    ],
-    "vips": []
-  },
-  {
-    "name": "void_radio",
-    "room_id": "6a6d7569533af3e0ccefad5e",
-    "api_token": "f645ea2ebc47b96949c4cfcebd201d6efa25e7b2c7eb475a9cd2e1fdaa476583",
-    "port": 5004,
-    "owner_username": "ElPhantom",
-    "icecast_url": "icecast://source:67kllmg8Hgvl@th-bkk03.altare.global:25817/void_radio.mp3",
-    "owners": [
-      "ElPhantom",
-      "abysmalvoid"
-    ],
-    "admins": [],
-    "moderators": [
-      "4h2"
-    ],
-    "vips": []
-  },
-  {
-    "name": "stoneymusic",
-    "room_id": "6ad81a58483b1e9731cb8336",
-    "api_token": "36f8f23b3efc15a6f2a6ba20b9d6870b6cc7cd350587054b5c3f27317ff20d50",
-    "port": 5005,
-    "owner_username": "ElPhantom",
-    "icecast_url": "icecast://source:pdG5cGtPY6Mg@node6.quaxly.com:26092/stonybunch.mp3",
-    "owners": [
-      "ElPhantom",
-      "stoneybunch"
-    ],
-    "admins": [],
-    "moderators": [
-      "bubblessss2",
-      "jackcyborg8",
-      "ducky_duu",
-      "Asher_idkkk",
-      "titanjack",
-      "Caprie_",
-      "coloury",
-      "SavageSmokeReaper"
+      "Trpple",
+      "Mephisto_",
+      "GothicGothGirlGGG",
+      "frobin",
+      "snowwhite_5",
+      "RavenPagan",
+      "AshThe420Puppy",
+      "bunni4204"
     ],
     "vips": [
-      "asher_idkkk",
-      "coloury"
+      "AshThe420Puppy",
+      "xD02x",
+      "wolfie_pupboy",
+      "hypm",
+      "PumpkinQueen6",
+      "SpoopyB"
     ],
     "bot_position": {
-      "x": 10.010000228882,
-      "y": 23.5,
-      "z": 28.5,
+      "x": 16.009998321533,
+      "y": 0.5,
+      "z": 28.499799728394,
       "facing": "FrontLeft"
     }
   },
   {
-    "name": "astral",
-    "room_id": "69d33d010a3b801448e77f32",
-    "api_token": "1147676e8e38611636f72b2498be49bc00e6038f03b4e2ea3c626e48f8b67e8a",
-    "port": 5006,
+    "name": "vrnom",
+    "room_id": "6af58fca51291a20e4b6c00d",
+    "api_token": "a489994736a3011f5ab4e5470a92d73b744aaa2be587b5ba47206bcb7786ee17",
+    "port": 5011,
     "owner_username": "ElPhantom",
-    "icecast_url": "icecast://source:Zt4shh2BzZjg@th-bkk03.altare.global:25817/astral.mp3",
+    "icecast_url": "icecast://source:BkurjyQTU035@node6.quaxly.com:26140/bigaka.mp3",
     "owners": [
-      "ElPhantom",
-      "astralabyss"
-    ],
-    "admins": [],
-    "moderators": [],
-    "vips": [
-      "AstralAbyss"
-    ]
-  },
-  {
-    "name": "mosey",
-    "room_id": "6aec69a7e2a7d9240ec3e2f8",
-    "api_token": "a499de3e3c664dee6d661e5d4f2fffd93661cfad1b93ba134f323fff00d23510",
-    "port": 5007,
-    "owner_username": "ElPhantom",
-    "icecast_url": "icecast://source:3Wxwic1d5GLy@th-bkk03.altare.global:25817/mosey.mp3",
-    "owners": [
-      "ElPhantom",
-      "imosey"
+      "willi_adoville",
+      "ephabie_",
+      "ornella.cesmoi",
+      "big_aka47",
+      "b1g_g",
+      "big_aka",
+      "01h128"
     ],
     "admins": [],
     "moderators": [
-      "iMosey",
-      "OnlyPixels",
-      "PRllNCE",
-      "_GEEKED_",
-      "yappaholic",
-      "bnbn_",
-      "shesalwysdancing",
-      "IICleo"
+      "K_G7",
+      "Orleans_Brown",
+      "Ornella.cesmoi",
+      "S_txne",
+      "la_diva_229",
+      "La.dame_secrete",
+      "Ephabie_",
+      "BIG_AKA47",
+      "evra2251",
+      "El_xavie_22",
+      "Zaba_2",
+      "criminel2guerre",
+      "LVTTHUN3",
+      "analiss2",
+      "Cam_237",
+      "0_Matheo_0"
     ],
-    "vips": []
+    "vips": [
+      "Jasmina_27",
+      "la_diva_229",
+      "BB_NICAPOL",
+      "Wvntche2",
+      "La.dame_secrete",
+      "__himra__",
+      "Zaba_2",
+      "Kess_LK2",
+      "teilla_lazou",
+      "01h128",
+      "ApproachabilityCampaigning"
+    ],
+    "bot_position": {
+      "x": 16.009998321533,
+      "y": 0.5,
+      "z": 28.499799728394,
+      "facing": "FrontLeft"
+    }
   },
   {
-    "name": "cardil",
-    "room_id": "69daca30a7717ddbf4760864",
-    "api_token": "510d62afa65932550391835a0e26f4fb12b7409804ab1d6975b8bd8ef74d8371",
-    "port": 5010,
+    "name": "good",
+    "room_id": "69f0bbb2c42da99c26ef3586",
+    "api_token": "a55e3a75056f7b16befcd0f05c86d4183b334fb5996bfaf3b2cbe5e5dc548a64",
+    "port": 5012,
     "owner_username": "ElPhantom",
-    "icecast_url": "icecast://source:n26MZvvBJRZy@node8.quaxly.com:25292/venom.mp3",
+    "icecast_url": "icecast://source:s2OznXuqVhEo@node6.quaxly.com:26140/goodbrif.mp3",
     "owners": [
       "ElPhantom",
-      "sugarellaaj",
-      "ms.chocoa"
+      "brfreezy",
+      "goodgrief"
     ],
     "admins": [],
     "moderators": [
-      "BeBeDeBe"
+      "VexxedV"
     ],
     "vips": [
-      "BeBeDeBe"
-    ]
-  },
-  {
-    "name": "college_radio",
-    "room_id": "6a4a246d0332d02a4b69b343",
-    "api_token": "89e639d14a82e99fab282ed039bb961993fb0ad4932f44e5c1f767a033d0753a",
-    "port": 5013,
-    "owner_username": "ElPhantom",
-    "icecast_url": "icecast://source:1OYe52BIsQ11@node6.quaxly.com:26447/college_radio.mp3",
-    "owners": [
-      "ElPhantom",
-      "laz_lux3"
+      "VexxedV"
     ],
-    "admins": [],
-    "moderators": [],
-    "vips": [
-      "_Alex3.0"
-    ]
-  },
-  {
-    "name": "hits-70s-radio159",
-    "room_id": "6af0ac864bd336566b123caa",
-    "api_token": "84ae267f18b84351fb33896d2dbfa4e62a306c3ac9792d9d5b41dfa5c508cd1c",
-    "port": 5014,
-    "owner_username": "ElPhantom",
-    "icecast_url": "icecast://Venos_Ramk:bansal001@live.radioking.com:80/hits-70s-radio159",
-    "owners": [
-      "ElPhantom",
-      "4h2",
-      "dinkydeb"
-    ],
-    "admins": [],
-    "moderators": [],
-    "vips": []
-  },
-  {
-    "name": "gay_radio",
-    "room_id": "6ac20772e09c6fc2f71352e4",
-    "api_token": "9ec47851257c26a4c5f63e0de53992339b5e9b560d350b5a16d8acb5215f3aea",
-    "port": 5015,
-    "owner_username": "ElPhantom",
-    "icecast_url": "icecast://source:ajKGKcbE8nSo@node6.quaxly.com:26447/gay_radio.mp3",
-    "owners": [
-      "ElPhantom",
-      "vixzpz"
-    ],
-    "admins": [],
-    "moderators": []
+    "bot_position": {
+      "x": 1.492928981781,
+      "y": 0.0,
+      "z": 0.50707107782364,
+      "facing": "FrontRight"
+    }
   }
 ]
+
