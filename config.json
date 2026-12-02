@@ -1,6 +1,6 @@
 [
   {
-    "name": "vrnom",
+    "name": "vom",
     "room_id": "6b0c1275f8e4a0bff91414c4",
     "api_token": "49b7b8df025e8b49328988a907d157d731c0a2294767c97bdc257becd1134939",
     "port": 5011,
@@ -37,7 +37,7 @@
     }
   },
   {
-    "name": "vrnom",
+    "name": "v",
     "room_id": "6af58fca51291a20e4b6c00d",
     "api_token": "a489994736a3011f5ab4e5470a92d73b744aaa2be587b5ba47206bcb7786ee17",
     "port": 5011,
