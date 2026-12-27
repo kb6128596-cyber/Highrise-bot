@@ -1,24 +1,27 @@
 [
   {
-    "name": "good",
-    "room_id": "6b1ade90e327d5714a5749c5",
-    "api_token": "9454dbe77c3a201b85ebbf136f2bd5920c62eb4db47019a986a02444cf1192eb",
-    "port": 5012,
+    "name": "evert",
+    "room_id": "672d2c54d286b946048f9189",
+    "api_token": "a947515aa0a805d2b1802e90540ed6296485f48ef83d7a243d77bc03449bfaf7",
+    "port": 5000,
     "owner_username": "ElPhantom",
-    "icecast_url": "icecast://source:K69CHVsUd7Fs@node6.quaxly.com:26821/blaties.mp3",
+    "icecast_url": "icecast://source:lQHQD19Al10d@51.77.216.159:25154/shebly.mp3",
     "owners": [
-      "ElPhantom",
-      "Blaties",
-      "Insz"
+      "_AnsH._02",
+      "MEJIAREYES",
+      "Drr_DooM",
+      "Account001"
     ],
-    "moderators": [],
-    "vips": [],
-    "bot_position": {
-      "x": 23.492929458618,
-      "y": 1.25,
-      "z": 11.007071495056,
-      "facing": "FrontRight"
-    },
+    "moderators": [
+      "Irina_shayk"
+    ],
+    "vips": [
+      "_Eclipze_",
+      "Irina_shayk",
+      "The_aliza",
+      "HELL_GOD",
+      "harsh013"
+    ],
     "bot_outfit": [
       {
         "type": "clothing",
@@ -29,14 +32,14 @@
       },
       {
         "type": "clothing",
-        "id": "shirt-n_electionsuitdark",
+        "id": "shirt-m_suit_black",
         "amount": 1,
         "account_bound": false,
         "palette": -1
       },
       {
         "type": "clothing",
-        "id": "pants-n_electionpantsdark",
+        "id": "pants-n_room12019formalslacksblack",
         "amount": 1,
         "account_bound": false,
         "palette": -1
@@ -57,7 +60,7 @@
       },
       {
         "type": "clothing",
-        "id": "shoes-n_2016artistloafers",
+        "id": "shoes-n_platformsneakerblack",
         "amount": 1,
         "account_bound": false,
         "palette": -1
@@ -97,234 +100,7 @@
         "account_bound": false,
         "palette": -1
       }
-    ],
-    "room_link": "https://high.rs/world?id=6894bd39e3e4a405517cb530&ownedRoomId=6b1ade90e327d5714a5749c5&invite_id=6b30a607f3c00e0aa1e7754c"
-  },
-  {
-    "name": "vrn",
-    "room_id": "6b2559072ebe7afc304b7ff3",
-    "api_token": "57d232a120b4a9de4f075ace813109097e38e38b96f3136abefaa558a5df5fcb",
-    "port": 5011,
-    "owner_username": "ElPhantom",
-    "icecast_url": "icecast://source:j87poKc61orp@195.123.189.241:25790/musiv.mp3",
-    "owners": [
-      "ElPhantom",
-      "ix.w",
-      "Blu.en",
-      "RonicaV_",
-      "callouus"
-    ],
-    "moderators": [],
-    "vips": [
-      "Blu.en",
-      "canlatte"
-    ],
-    "bot_position": {
-      "x": 16.009998321533,
-      "y": 0.5,
-      "z": 28.499799728394,
-      "facing": "FrontLeft"
-    },
-    "bot_outfit": [
-      {
-        "type": "clothing",
-        "id": "body-flesh",
-        "amount": 1,
-        "account_bound": false,
-        "palette": 27
-      },
-      {
-        "type": "clothing",
-        "id": "shirt-n_duckdailyrewards2018ducktop",
-        "amount": 1,
-        "account_bound": false,
-        "palette": 0
-      },
-      {
-        "type": "clothing",
-        "id": "pants-n_underwearupdate2024stringundiesnude",
-        "amount": 1,
-        "account_bound": false,
-        "palette": 0
-      },
-      {
-        "type": "clothing",
-        "id": "hat-n_duckdailyrewards2018hoodiehat_1",
-        "amount": 1,
-        "account_bound": false,
-        "palette": 0
-      },
-      {
-        "type": "clothing",
-        "id": "eyebrow-n_salonshop2018fashionbrows",
-        "amount": 1,
-        "account_bound": false,
-        "palette": 1
-      },
-      {
-        "type": "clothing",
-        "id": "eye-n_basic2018dolleyes",
-        "amount": 1,
-        "account_bound": false,
-        "palette": 10
-      },
-      {
-        "type": "clothing",
-        "id": "nose-n_01",
-        "amount": 1,
-        "account_bound": false,
-        "palette": 0
-      },
-      {
-        "type": "clothing",
-        "id": "mouth-basic2018smirk",
-        "amount": 1,
-        "account_bound": false,
-        "palette": 8
-      },
-      {
-        "type": "clothing",
-        "id": "hair_front-n_arcticfriendsskypass2022frozentipsmale",
-        "amount": 1,
-        "account_bound": false,
-        "palette": 5
-      },
-      {
-        "type": "clothing",
-        "id": "hair_back-n_starstruckudcrewards022023alticslonghair",
-        "amount": 1,
-        "account_bound": false,
-        "palette": 5
-      },
-      {
-        "type": "clothing",
-        "id": "shoes-n_2017bathtimeduckshoes",
-        "amount": 1,
-        "account_bound": false,
-        "palette": 0
-      }
-    ],
-    "PROMOS": {}
-  },
-  {
-    "name": "vr",
-    "room_id": "6afa94c41bd4404b7f056e09",
-    "api_token": "587b76c86b5ee04fb7c4d7bd7e99bdc30605d125c47ef2cabb63e2fbd275357f",
-    "port": 5011,
-    "owner_username": "ElPhantom",
-    "icecast_url": "icecast://source:hv1g96KxWwAk@node6.quaxly.com:26821/destiny.mp3",
-    "owners": [
-      "ElPhantom",
-      "st4rgirlxoxo"
-    ],
-    "moderators": [],
-    "vips": [],
-    "bot_position": {
-      "x": 16.009998321533,
-      "y": 0.5,
-      "z": 28.499799728394,
-      "facing": "FrontLeft"
-    },
-    "bot_outfit": [
-      {
-        "type": "clothing",
-        "id": "body-flesh",
-        "amount": 1,
-        "account_bound": false,
-        "palette": 0
-      },
-      {
-        "type": "clothing",
-        "id": "dress-f_teadress",
-        "amount": 1,
-        "account_bound": false,
-        "palette": -1
-      },
-      {
-        "type": "clothing",
-        "id": "skirt-n_junepicnicudcskypass2023veradollprimaveradaisybottoms",
-        "amount": 1,
-        "account_bound": false,
-        "palette": -1
-      },
-      {
-        "type": "clothing",
-        "id": "shoes-n_2016teacherheels",
-        "amount": 1,
-        "account_bound": false,
-        "palette": 0
-      },
-      {
-        "type": "clothing",
-        "id": "hair_front-n_basic2018pulledbackbangs",
-        "amount": 1,
-        "account_bound": false,
-        "palette": 23
-      },
-      {
-        "type": "clothing",
-        "id": "hair_back-n_doodlekitchen2026valentinesbraids8",
-        "amount": 1,
-        "account_bound": false,
-        "palette": 23
-      },
-      {
-        "type": "clothing",
-        "id": "eye-n_octhrsupport2024almond",
-        "amount": 1,
-        "account_bound": false,
-        "palette": 0
-      },
-      {
-        "type": "clothing",
-        "id": "eyebrow-n_salonshop2018fashionbrows",
-        "amount": 1,
-        "account_bound": false,
-        "palette": 14
-      },
-      {
-        "type": "clothing",
-        "id": "mouth-n_octhrsupport2024sweetlips",
-        "amount": 1,
-        "account_bound": false,
-        "palette": 2
-      },
-      {
-        "type": "clothing",
-        "id": "nose-n_03",
-        "amount": 1,
-        "account_bound": false,
-        "palette": 0
-      },
-      {
-        "type": "clothing",
-        "id": "gloves-n_salonshop2018pinknails",
-        "amount": 1,
-        "account_bound": false,
-        "palette": 0
-      },
-      {
-        "type": "clothing",
-        "id": "hat-n_alleycat2026set2catpinrecolor",
-        "amount": 1,
-        "account_bound": false,
-        "palette": 0
-      },
-      {
-        "type": "clothing",
-        "id": "handbag-n_everydaybotanica2026set8bobatea",
-        "amount": 1,
-        "account_bound": false,
-        "palette": 0
-      },
-      {
-        "type": "clothing",
-        "id": "freckle-n_basic2018freckle22",
-        "amount": 1,
-        "account_bound": false,
-        "palette": -1
-      }
-    ],
-    "PROMOS": {}
+    ]
   }
 ]
+
