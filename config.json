@@ -1,183 +1,224 @@
 [
   {
-    "name": "evert",
-    "room_id": "6aa89870388b50185b83d551",
-    "api_token": "de644fcdf0e06bebbecb880472f5bb554e33aed9fc5bd8f754578ac036205732",
-    "port": 5000,
+    "name": "good",
+    "room_id": "6b1ade90e327d5714a5749c5",
+    "api_token": "9454dbe77c3a201b85ebbf136f2bd5920c62eb4db47019a986a02444cf1192eb",
+    "port": 5012,
     "owner_username": "ElPhantom",
-    "icecast_url": "icecast://source:E9HvMf418x4Z@195.123.189.241:25790/vrnom.mp3",
+    "icecast_url": "icecast://source:K69CHVsUd7Fs@node6.quaxly.com:26821/blaties.mp3",
     "owners": [
       "ElPhantom",
-      "lunita_1_"
+      "Blaties",
+      "Insz"
     ],
     "moderators": [],
-    "vips": []
-  },
-  {
-    "name": "4h2",
-    "room_id": "6ad4624649bcc1fe1ef2719e",
-    "api_token": "6a3c888cc5db8e57f95e9368ce88476f8e3dbfa1ba0af0c910c26fab6acf20eb",
-    "port": 5003,
-    "owner_username": "ElPhantom",
-    "icecast_url": "icecast://source:SGgeIedFvFO3@th-bkk03.altare.global:25817/4h2.mp3",
-    "owners": [
-      "ElPhantom",
-      "4h2",
-      "user00xdrago"
-    ],
-    "moderators": [
-      "user00xdrago"
-    ],
-    "vips": []
-  },
-  {
-    "name": "void_radio",
-    "room_id": "6a6d7569533af3e0ccefad5e",
-    "api_token": "f645ea2ebc47b96949c4cfcebd201d6efa25e7b2c7eb475a9cd2e1fdaa476583",
-    "port": 5004,
-    "owner_username": "ElPhantom",
-    "icecast_url": "icecast://source:67kllmg8Hgvl@th-bkk03.altare.global:25817/void_radio.mp3",
-    "owners": [
-      "ElPhantom",
-      "abysmalvoid"
-    ],
-    "moderators": [
-      "4h2"
-    ],
-    "vips": []
-  },
-  {
-    "name": "stoneymusic",
-    "room_id": "6ad81a58483b1e9731cb8336",
-    "api_token": "36f8f23b3efc15a6f2a6ba20b9d6870b6cc7cd350587054b5c3f27317ff20d50",
-    "port": 5005,
-    "owner_username": "ElPhantom",
-    "icecast_url": "icecast://source:pdG5cGtPY6Mg@node6.quaxly.com:26092/stonybunch.mp3",
-    "owners": [
-      "ElPhantom",
-      "stoneybunch"
-    ],
-    "moderators": [
-      "bubblessss2",
-      "jackcyborg8",
-      "ducky_duu",
-      "Asher_idkkk",
-      "titanjack",
-      "Caprie_",
-      "coloury",
-      "SavageSmokeReaper"
-    ],
-    "vips": [
-      "asher_idkkk",
-      "coloury"
-    ],
+    "vips": [],
     "bot_position": {
-      "x": 10.010000228882,
-      "y": 23.5,
-      "z": 28.5,
+      "x": 23.492929458618,
+      "y": 1.25,
+      "z": 11.007071495056,
+      "facing": "FrontRight"
+    },
+    "bot_outfit": [
+      {
+        "type": "clothing",
+        "id": "body-flesh",
+        "amount": 1,
+        "account_bound": false,
+        "palette": 65
+      },
+      {
+        "type": "clothing",
+        "id": "shirt-n_electionsuitdark",
+        "amount": 1,
+        "account_bound": false,
+        "palette": -1
+      },
+      {
+        "type": "clothing",
+        "id": "pants-n_electionpantsdark",
+        "amount": 1,
+        "account_bound": false,
+        "palette": -1
+      },
+      {
+        "type": "clothing",
+        "id": "nose-n_01",
+        "amount": 1,
+        "account_bound": false,
+        "palette": -1
+      },
+      {
+        "type": "clothing",
+        "id": "glasses-n_registrationavatars2023billieglasses",
+        "amount": 1,
+        "account_bound": false,
+        "palette": -1
+      },
+      {
+        "type": "clothing",
+        "id": "shoes-n_2016artistloafers",
+        "amount": 1,
+        "account_bound": false,
+        "palette": -1
+      },
+      {
+        "type": "clothing",
+        "id": "mouth-n_aprilfoolsinvisible2020mouth",
+        "amount": 1,
+        "account_bound": false,
+        "palette": 0
+      },
+      {
+        "type": "clothing",
+        "id": "hair_front-n_malenew01",
+        "amount": 1,
+        "account_bound": false,
+        "palette": 1
+      },
+      {
+        "type": "clothing",
+        "id": "hair_back-n_malenew01",
+        "amount": 1,
+        "account_bound": false,
+        "palette": 1
+      },
+      {
+        "type": "clothing",
+        "id": "eye-n_basic2018zanyeyes",
+        "amount": 1,
+        "account_bound": false,
+        "palette": 7
+      },
+      {
+        "type": "clothing",
+        "id": "eyebrow-n_21",
+        "amount": 1,
+        "account_bound": false,
+        "palette": -1
+      }
+    ],
+    "room_link": "https://high.rs/world?id=6894bd39e3e4a405517cb530&ownedRoomId=6b1ade90e327d5714a5749c5&invite_id=6b30b868f04ae8578cc94f22"
+  },
+  {
+    "name": "vr",
+    "room_id": "6afa94c41bd4404b7f056e09",
+    "api_token": "587b76c86b5ee04fb7c4d7bd7e99bdc30605d125c47ef2cabb63e2fbd275357f",
+    "port": 5011,
+    "owner_username": "ElPhantom",
+    "icecast_url": "icecast://source:hv1g96KxWwAk@node6.quaxly.com:26821/destiny.mp3",
+    "owners": [
+      "ElPhantom",
+      "st4rgirlxoxo"
+    ],
+    "moderators": [],
+    "vips": [],
+    "bot_position": {
+      "x": 16.009998321533,
+      "y": 0.5,
+      "z": 28.499799728394,
       "facing": "FrontLeft"
-    }
-  },
-  {
-    "name": "astral",
-    "room_id": "69d33d010a3b801448e77f32",
-    "api_token": "1147676e8e38611636f72b2498be49bc00e6038f03b4e2ea3c626e48f8b67e8a",
-    "port": 5006,
-    "owner_username": "ElPhantom",
-    "icecast_url": "icecast://source:EdYTOhp9wpML@node6.quaxly.com:26092/cloud.mp3",
-    "owners": [
-      "ElPhantom",
-      "astralabyss"
+    },
+    "bot_outfit": [
+      {
+        "type": "clothing",
+        "id": "body-flesh",
+        "amount": 1,
+        "account_bound": false,
+        "palette": 0
+      },
+      {
+        "type": "clothing",
+        "id": "dress-f_teadress",
+        "amount": 1,
+        "account_bound": false,
+        "palette": -1
+      },
+      {
+        "type": "clothing",
+        "id": "skirt-n_junepicnicudcskypass2023veradollprimaveradaisybottoms",
+        "amount": 1,
+        "account_bound": false,
+        "palette": -1
+      },
+      {
+        "type": "clothing",
+        "id": "shoes-n_2016teacherheels",
+        "amount": 1,
+        "account_bound": false,
+        "palette": 0
+      },
+      {
+        "type": "clothing",
+        "id": "hair_front-n_basic2018pulledbackbangs",
+        "amount": 1,
+        "account_bound": false,
+        "palette": 23
+      },
+      {
+        "type": "clothing",
+        "id": "hair_back-n_doodlekitchen2026valentinesbraids8",
+        "amount": 1,
+        "account_bound": false,
+        "palette": 23
+      },
+      {
+        "type": "clothing",
+        "id": "eye-n_octhrsupport2024almond",
+        "amount": 1,
+        "account_bound": false,
+        "palette": 0
+      },
+      {
+        "type": "clothing",
+        "id": "eyebrow-n_salonshop2018fashionbrows",
+        "amount": 1,
+        "account_bound": false,
+        "palette": 14
+      },
+      {
+        "type": "clothing",
+        "id": "mouth-n_octhrsupport2024sweetlips",
+        "amount": 1,
+        "account_bound": false,
+        "palette": 2
+      },
+      {
+        "type": "clothing",
+        "id": "nose-n_03",
+        "amount": 1,
+        "account_bound": false,
+        "palette": 0
+      },
+      {
+        "type": "clothing",
+        "id": "gloves-n_salonshop2018pinknails",
+        "amount": 1,
+        "account_bound": false,
+        "palette": 0
+      },
+      {
+        "type": "clothing",
+        "id": "hat-n_alleycat2026set2catpinrecolor",
+        "amount": 1,
+        "account_bound": false,
+        "palette": 0
+      },
+      {
+        "type": "clothing",
+        "id": "handbag-n_everydaybotanica2026set8bobatea",
+        "amount": 1,
+        "account_bound": false,
+        "palette": 0
+      },
+      {
+        "type": "clothing",
+        "id": "freckle-n_basic2018freckle22",
+        "amount": 1,
+        "account_bound": false,
+        "palette": -1
+      }
     ],
-    "moderators": [],
-    "vips": [
-      "AstralAbyss"
-    ]
-  },
-  {
-    "name": "mosey",
-    "room_id": "6aec69a7e2a7d9240ec3e2f8",
-    "api_token": "a499de3e3c664dee6d661e5d4f2fffd93661cfad1b93ba134f323fff00d23510",
-    "port": 5007,
-    "owner_username": "ElPhantom",
-    "icecast_url": "icecast://source:3Wxwic1d5GLy@th-bkk03.altare.global:25817/mosey.mp3",
-    "owners": [
-      "ElPhantom",
-      "imosey"
-    ],
-    "moderators": [
-      "iMosey",
-      "OnlyPixels",
-      "PRllNCE",
-      "_GEEKED_",
-      "yappaholic",
-      "bnbn_",
-      "shesalwysdancing",
-      "IICleo"
-    ],
-    "vips": []
-  },
-  {
-    "name": "cardil",
-    "room_id": "69daca30a7717ddbf4760864",
-    "api_token": "510d62afa65932550391835a0e26f4fb12b7409804ab1d6975b8bd8ef74d8371",
-    "port": 5010,
-    "owner_username": "ElPhantom",
-    "icecast_url": "icecast://source:n26MZvvBJRZy@node8.quaxly.com:25292/venom.mp3",
-    "owners": [
-      "ElPhantom",
-      "sugarellaaj",
-      "ms.chocoa"
-    ],
-    "moderators": [
-      "BeBeDeBe"
-    ],
-    "vips": [
-      "BeBeDeBe"
-    ]
-  },
-  {
-    "name": "college_radio",
-    "room_id": "6a4a246d0332d02a4b69b343",
-    "api_token": "89e639d14a82e99fab282ed039bb961993fb0ad4932f44e5c1f767a033d0753a",
-    "port": 5013,
-    "owner_username": "ElPhantom",
-    "icecast_url": "icecast://source:1OYe52BIsQ11@node6.quaxly.com:26447/college_radio.mp3",
-    "owners": [
-      "ElPhantom",
-      "laz_lux3"
-    ],
-    "moderators": [],
-    "vips": [
-      "_Alex3.0"
-    ]
-  },
-  {
-    "name": "hits-70s-radio159",
-    "room_id": "6af0ac864bd336566b123caa",
-    "api_token": "84ae267f18b84351fb33896d2dbfa4e62a306c3ac9792d9d5b41dfa5c508cd1c",
-    "port": 5014,
-    "owner_username": "ElPhantom",
-    "icecast_url": "icecast://Venos_Ramk:bansal001@live.radioking.com:80/hits-70s-radio159",
-    "owners": [
-      "ElPhantom",
-      "4h2",
-      "dinkydeb"
-    ],
-    "moderators": [],
-    "vips": []
-  },
-  {
-    "name": "gay_radio",
-    "room_id": "6ac20772e09c6fc2f71352e4",
-    "api_token": "9ec47851257c26a4c5f63e0de53992339b5e9b560d350b5a16d8acb5215f3aea",
-    "port": 5015,
-    "owner_username": "ElPhantom",
-    "icecast_url": "icecast://source:ajKGKcbE8nSo@node6.quaxly.com:26447/gay_radio.mp3",
-    "owners": [
-      "ElPhantom",
-      "vixzpz"
-    ],
-    "moderators": []
+    "PROMOS": {}
   }
 ]
